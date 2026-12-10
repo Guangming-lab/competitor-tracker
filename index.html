@@ -502,9 +502,10 @@
   <div class="header-top" data-page-node-id="XdKm7RtQ0C8KSi562nrh91">
     <div data-page-node-id="bTGRBLxepHSfVt3av6Sro5">
       <h1 data-page-node-id="T5CSkQCtk2kHaw3fkioQrg">激光气体检测行业 · 竞品跟踪库</h1>
-      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-10 15:05 ｜ 版本 v29 ｜ 专利/近期动态更新(2026.11-12)·打开自动同步最新版</div>
+      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-10 15:28 ｜ 版本 v30 ｜ 新增营销视图（公司动态/产品对比/客户行业地图）·打开自动同步最新版</div>
     </div>
     <div style="display:flex; gap:8px; align-items:center;" data-page-node-id="CzYOWNHJSKetGCmayk28y4">
+      <a href="market.html" class="logout-btn" style="text-decoration:none;display:inline-flex;align-items:center;">营销视图 →</a>
       <button class="logout-btn" onclick="doLogout()" data-page-node-id="ab3Z87hfR7JOshPUEpKXhw">退出登录</button>
     </div>
   </div>
@@ -1818,7 +1819,7 @@ document.getElementById('loginPass').addEventListener('keydown', function(e) { i
 document.getElementById('loginUser').addEventListener('keydown', function(e) { if(e.key==='Enter') doLogin(); });
 
 // ===== 头部版本戳：便于核对是否最新版（缓存自检） =====
-var BUILD_TIME = '2026-12-10 15:05';  // 数据更新时间（每次部署时更新，精确到分钟）
+var BUILD_TIME = '2026-12-10 15:28';  // 数据更新时间（每次部署时更新，精确到分钟）
 function updateHeaderMeta() {
   var rivals = companies.length;
   var CY = new Date().getFullYear();
@@ -1833,7 +1834,7 @@ function updateHeaderMeta() {
   });
   var el = document.getElementById('headerMeta');
   if(!el) return;
-  el.innerHTML = '数据更新：'+BUILD_TIME+' ｜ 版本 v29 ｜ 竞品 '+rivals+' 家 ｜ 近期动态(本年) '+entries+' 条 ｜ 带可点击来源 '+withSrc+' 条';
+  el.innerHTML = '数据更新：'+BUILD_TIME+' ｜ 版本 v30 ｜ 竞品 '+rivals+' 家 ｜ 近期动态(本年) '+entries+' 条 ｜ 带可点击来源 '+withSrc+' 条';
 }
 
 // ===== INIT =====
@@ -1943,7 +1944,7 @@ document.addEventListener('keydown', function(e) {
 
 // ===== 自动版本同步：探测线上版本，落后则无感重载最新页面（免手动清缓存） =====
 (function(){
-  var LOCAL_BUILD = '2026-12-10 15:05';
+  var LOCAL_BUILD = '2026-12-10 15:28';
   try{
     fetch('version.json?t=' + Date.now(), {cache:'no-store', method:'GET'})
       .then(function(r){ return r.json(); })
