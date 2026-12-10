@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>激光气体检测行业 · 竞品跟踪库 · 营销视图</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--text:#14243d;--sub:#5e708a;--line:#dce5f1;--primary:#2563eb;--primary-soft:#eaf1ff;--teal:#0d9488;--teal-soft:#e6f7f4;--amber:#b45309;--amber-soft:#fff3e0;--red:#dc2626;--red-soft:#fee2e2;--purple:#7c3aed;--purple-soft:#f1e9ff;--shadow:0 2px 12px rgba(23,43,77,.07)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;font-size:13px;line-height:1.6}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px 80px}
+.header{background:#fff;border-bottom:1px solid var(--line);padding:16px 0 0}
+.header-in{max-width:1280px;margin:0 auto;padding:0 20px;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h1{font-size:19px;margin:0 0 4px;font-weight:600;letter-spacing:.3px}
+.meta{font-size:12px;color:var(--sub)}
+.head-links{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;color:var(--text);border-radius:8px;padding:6px 11px;font-size:12px;cursor:pointer;font-family:inherit;transition:.15s}
+.btn:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn.primary:hover{background:#1d4ed8;color:#fff}
+.tabs{display:flex;gap:4px;margin-top:16px;flex-wrap:wrap}
+.tab{border:1px solid transparent;border-bottom:none;background:transparent;color:var(--sub);padding:10px 18px;border-radius:10px 10px 0 0;cursor:pointer;font-size:14px;font-family:inherit}
+.tab:hover{color:var(--primary)}
+.tab.on{background:#fff;border-color:var(--line);color:var(--primary);font-weight:600}
+.view{display:none;padding-top:18px}
+.view.on{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:16px;margin-bottom:16px}
+.panel h2{font-size:15px;margin:0 0 4px;font-weight:600}
+.hint{font-size:12px;color:var(--sub);margin:0 0 12px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.filters input,.filters select{border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:12px;font-family:inherit;background:#fff;color:var(--text);outline:none}
+.filters input:focus,.filters select:focus{border-color:var(--primary)}
+.filters input[type=text]{width:220px}
+.badge{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11px;white-space:nowrap}
+.b-blue{background:var(--primary-soft);color:var(--primary)}
+.b-green{background:var(--teal-soft);color:var(--teal)}
+.b-amber{background:var(--amber-soft);color:var(--amber)}
+.b-red{background:var(--red-soft);color:var(--red)}
+.b-purple{background:var(--purple-soft);color:var(--purple)}
+.b-gray{background:#eef2f7;color:var(--sub)}
+.feed{display:grid;gap:10px}
+.item{border:1px solid var(--line);border-left:3px solid var(--primary);border-radius:8px;padding:11px 13px;background:#fff}
+.item.win{border-left-color:var(--teal)}
+.item.new{border-left-color:var(--amber)}
+.item .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:5px}
+.item .co{font-weight:600;font-size:13px}
+.item .date{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--sub);font-size:12px}
+.item .desc{color:#33465f;line-height:1.7;word-break:break-word}
+.item .src{margin-left:6px;font-size:12px;font-weight:600}
+.more{padding:10px;text-align:center;color:var(--sub)}
+table{border-collapse:collapse;width:100%;font-size:12px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f7fafd;font-weight:600;color:var(--sub);white-space:nowrap}
+td.num,th.num{text-align:center;font-variant-numeric:tabular-nums}
+.matrix td.cell{cursor:pointer;text-align:center;font-size:14px;font-weight:600;color:var(--primary)}
+.matrix td.cell:hover{background:var(--primary-soft)}
+.matrix td.cell.zero{color:#b9c4d2;font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.fam{border:1px solid var(--line);border-radius:10px;padding:12px;background:#fff}
+.fam h3{font-size:13px;margin:0 0 6px;font-weight:600;display:flex;justify-content:space-between}
+.fam .who{color:var(--sub);font-size:12px;line-height:1.7;max-height:96px;overflow:auto}
+.fam label{display:block;font-size:12px;margin-top:4px;cursor:pointer}
+.cmp td{font-size:12px}
+.cmp th{width:110px}
+.scroll{overflow:auto}
+.login{position:fixed;inset:0;background:#eaf2ff;display:flex;justify-content:center;align-items:center;z-index:99}
+.login.hidden{display:none}
+.login-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;width:320px;box-shadow:0 12px 40px rgba(23,43,77,.16)}
+.login-box h2{margin:0 0 6px;font-size:18px}
+.login-box p{color:var(--sub);font-size:12px;margin:0 0 18px}
+.login-box input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:10px;font-family:inherit;font-size:14px}
+.login-box .btn{width:100%;padding:11px;font-size:14px}
+.err{color:var(--red);font-size:12px;display:none;margin-bottom:8px}
+.foot{text-align:center;color:var(--sub);font-size:12px;padding:18px 0}
+@media(max-width:700px){.filters input[type=text]{width:100%}.wrap{padding:0 12px 60px}.header-in{padding:0 12px}}
+</style>
+</head>
+<body>
+<div class="login" id="loginOverlay">
+  <div class="login-box">
+    <h2>营销视图登录</h2>
+    <p>与主库同一账号，登录后可在同一浏览器内自由切换。</p>
+    <input id="loginUser" placeholder="用户名" autocomplete="off">
+    <input id="loginPass" type="password" placeholder="密码" autocomplete="off">
+    <div class="err" id="loginError">账号或密码错误</div>
+    <button class="btn primary" onclick="doLogin()">登录</button>
+  </div>
+</div>
+<div class="header">
+  <div class="header-in">
+    <div>
+      <h1>激光气体检测行业 · 竞品跟踪库</h1>
+      <div class="meta" id="meta">营销视图 · 正在载入公司库…</div>
+    </div>
+    <div class="head-links">
+      <a class="btn" href="index.html">← 返回竞品总表</a>
+      <button class="btn" onclick="doLogout()">退出登录</button>
+    </div>
+  </div>
+  <div class="wrap" style="padding-bottom:0">
+    <div class="tabs">
+      <button class="tab on" data-v="dyn" onclick="switchView('dyn')">公司动态</button>
+      <button class="tab" data-v="prod" onclick="switchView('prod')">产品对比</button>
+      <button class="tab" data-v="map" onclick="switchView('map')">客户—行业地图</button>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+  <div class="view on" id="viewDyn">
+    <div class="panel">
+      <h2>同行动态情报流</h2>
+      <p class="hint">汇总全部公司「近期动态」与手动日志，按时间倒序。点击「来源」可查看原文，销售可直接引用。</p>
+      <div class="filters">
+        <input type="text" id="dynKey" placeholder="关键词：中标 / 新品 / 公司名 / 客户名" oninput="renderDyn()">
+        <select id="dynType" onchange="renderDyn()"><option value="">全部类型</option></select>
+        <select id="dynIndustry" onchange="renderDyn()"><option value="">全部行业</option></select>
+        <select id="dynRegion" onchange="renderDyn()"><option value="">全部地区</option></select>
+        <select id="dynYear" onchange="renderDyn()"><option value="">全部年份</option></select>
+        <button class="btn" onclick="clearDyn()">清除筛选</button>
+        <span id="dynCount" class="meta"></span>
+      </div>
+      <div class="feed" id="dynFeed"><div class="more">载入中…</div></div>
+      <div class="more"><button class="btn" id="dynMore" onclick="showMore()">显示更多</button></div>
+    </div>
+  </div>
+  <div class="view" id="viewProd">
+    <div class="panel">
+      <h2>产品族谱 · 谁在做同类产品</h2>
+      <p class="hint">按代表产品名称自动归类，勾选 2–4 家加入下方横向对比。对比维度沿用总表字段，不编造未收录的参数。</p>
+      <div class="filters">
+        <input type="text" id="prodKey" placeholder="搜索产品型号 / 关键词" oninput="renderFamilies()">
+        <select id="prodThreat" onchange="renderFamilies()"><option value="">全部威胁等级</option><option>高</option><option>中</option><option>低</option></select>
+        <span class="meta" id="prodHint"></span>
+      </div>
+      <div class="grid" id="families"></div>
+    </div>
+    <div class="panel">
+      <h2>横向对比台</h2>
+      <p class="hint">最多 4 家。缺少参数时显示「未收录」，不做猜测。</p>
+      <div class="scroll" id="compareBox"><div class="more">请在上方产品族谱中勾选公司</div></div>
+    </div>
+  </div>
+  <div class="view" id="viewMap">
+    <div class="panel">
+      <h2>行业 × 地区竞争热力表</h2>
+      <p class="hint">单元格为相关公司数量，点击数字查看该公司名单与项目动态。行业按公司「应用领域 / 产品 / 技术」自动归类，可多行业命中。</p>
+      <div class="scroll" id="matrixBox"><div class="more">载入中…</div></div>
+      <div id="matrixDetail" style="margin-top:12px"></div>
+    </div>
+    <div class="panel">
+      <h2>客户线索清单（从中标 / 项目动态自动提取）</h2>
+      <p class="hint">客户名称由公告文本自动抽取，<b>务必点「来源」核对原文</b>；地区优先取客户名中的省份，否则用中标竞品总部所在地区作参考。</p>
+      <div class="filters">
+        <input type="text" id="leadKey" placeholder="客户名 / 竞品 / 项目关键词" oninput="renderLeads()">
+        <select id="leadIndustry" onchange="renderLeads()"><option value="">全部客户行业</option></select>
+        <select id="leadRegion" onchange="renderLeads()"><option value="">全部地区</option></select>
+        <button class="btn" onclick="exportLeads()">导出 CSV</button>
+        <span class="meta" id="leadCount"></span>
+      </div>
+      <div class="scroll"><table id="leadTable"><thead><tr><th>客户 / 项目方</th><th>客户行业</th><th>地区</th><th>中标方（竞品）</th><th>时间</th><th>原文片段</th><th>来源</th></tr></thead><tbody id="leadBody"></tbody></table></div>
+    </div>
+  </div>
+  <div class="foot">数据来自竞品总表 index.html · 自动提取内容仅供内部参考，对外引用请以来源原文为准</div>
+</div>
+<script>
+const LOGIN_USER='AK',LOGIN_PASS='2026';
+const INDUSTRIES=['燃气/市政','石油石化','电力','环保','冶金矿山','城市生命线/管廊','其他'];
+const REGIONS=['华北','华东','华南','华中','西南','西北','东北','其他'];
+const PROV={'北京':'华北','天津':'华北','河北':'华北','山西':'华北','内蒙古':'华北','上海':'华东','江苏':'华东','浙江':'华东','安徽':'华东','福建':'华东','江西':'华东','山东':'华东','广东':'华南','广西':'华南','海南':'华南','河南':'华中','湖北':'华中','湖南':'华中','重庆':'西南','四川':'西南','云南':'西南','贵州':'西南','西藏':'西南','陕西':'西北','甘肃':'西北','青海':'西北','宁夏':'西北','新疆':'西北','辽宁':'东北','吉林':'东北','黑龙江':'东北','广州':'华南','深圳':'华南','珠海':'华南','佛山':'华南','东莞':'华南','高州':'华南','南宁':'华南','海口':'华南','杭州':'华东','宁波':'华东','南京':'华东','苏州':'华东','无锡':'华东','合肥':'华东','济南':'华东','青岛':'华东','福州':'华东','厦门':'华东','南昌':'华东','扬州':'华东','湖州':'华东','温州':'华东','武汉':'华中','长沙':'华中','郑州':'华中','成都':'西南','昆明':'西南','贵阳':'西南','西安':'西北','银川':'西北','兰州':'西北','固原':'西北','榆林':'西北','大庆':'东北','哈尔滨':'东北','沈阳':'东北','大连':'东北','长春':'东北'};
+const FAMILIES=[{k:'激光遥测 / 巡检',re:/遥测|巡检|无人机|车载|巡检车|扫描式/},{k:'手持 / 便携检测仪',re:/手持|便携|手提/},{k:'固定式 / 在线监测',re:/在线|固定式|监测仪|探测器|报警仪|云台/},{k:'家用燃气报警',re:/家用|户内|居民|燃气报警|家用燃气/},{k:'传感器 / 模组器件',re:/传感器|模组|器件|芯片|探测器核心/},{k:'光纤传感',re:/光纤|光栅|分布式测温/},{k:'平台 / 软件 / 计量',re:/平台|软件|系统|计量|GIS|数字化|信息化/},{k:'其他产品',re:/.*/}];
+let companies=[],allLogs=[],leads=[],dynLimit=30,selected=[];
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function extractArray(text,name){var i=text.indexOf('const '+name);if(i<0)i=text.indexOf('var '+name);if(i<0)return null;var b=text.indexOf('[',i),d=0,q=null,escFlag=false;for(var j=b;j<text.length;j++){var ch=text[j];if(q){if(escFlag)escFlag=false;else if(ch==='\\')escFlag=true;else if(ch===q)q=null;continue}if(ch==='"'||ch==="'")q=ch;else if(ch==='[')d++;else if(ch===']'){d--;if(d===0)return text.slice(b,j+1)}}return null}
+function splitSource(text){var m=String(text).match(/(.+?)\s*[｜|]\s*(https?:\/\/[^\s；;]+)\s*$/);return m?{desc:m[1].trim(),url:m[2].trim()}:{desc:String(text).trim(),url:''}}
+function guessType(t){if(/中标|候选人|入围|成交/.test(t))return '中标';if(/专利|知识产权/.test(t))return '专利';if(/融资|挂牌|IPO|轮投资/.test(t))return '融资';if(/新品|发布|推出|首发|量产|升级/.test(t))return '新品发布';if(/展|大会|论坛|峰会/.test(t))return '展会';if(/合作|签约|战略|联合/.test(t))return '合作';if(/营收|业绩|财报|净利|订单/.test(t))return '财报';if(/招标|投标|采购/.test(t))return '招投标';if(/认证|认定|获奖|入选|荣誉|资质/.test(t))return '资质荣誉';return '其他'}
+function parseLogs(c){if(!c.dynamics)return[];return c.dynamics.split(/；|;/).map(function(s){return s.trim()}).filter(Boolean).map(function(s,i){var sp=splitSource(s),d=sp.desc,m=d.match(/^(\d{4})[.\-年](\d{1,2})/),date='',body=d;if(m){date=m[1]+'-'+(m[2].length===1?'0'+m[2]:m[2]);body=d.slice(m[0].length).replace(/^[月\s]*/,'')}var ts=date?new Date(date.split('-')[0]+'/'+date.split('-')[1]+'/01').getTime():0;return{date:date||'',type:guessType(body),desc:body,url:sp.url,auto:true,ts:ts+i}})}
+function industriesOf(c){var t=[c.fields,c.products,c.tech].join(' '),r=[];if(/燃气|天然气|市政|管网|煤气|民用|家用|户内/.test(t))r.push('燃气/市政');if(/石油|石化|油气|油田|油库|LNG|化工|加油|储运/.test(t))r.push('石油石化');if(/电力|电网|供电|电厂|输电|变电/.test(t))r.push('电力');if(/环保|生态|环境|水务|排放|温室气体/.test(t))r.push('环保');if(/冶金|钢铁|焦化|有色|矿山|煤矿|铸造|冶炼/.test(t))r.push('冶金矿山');if(/生命线|管廊|隧道|地下空间|城市安全|消防/.test(t))r.push('城市生命线/管廊');return r.length?r:['其他']}
+function regionOf(s){s=String(s||'');for(var k in PROV){if(s.indexOf(k)>=0)return PROV[k]}return '其他'}
+function typeBadge(t){var m={'中标':'b-green','新品发布':'b-amber','招投标':'b-blue','专利':'b-purple','合作':'b-teal'};return '<span class="badge '+(m[t]||'b-gray')+'">'+esc(t)+'</span>'}
+function threatBadge(t){var m={'高':'b-red','中':'b-amber','低':'b-green'};return '<span class="badge '+(m[t]||'b-gray')+'">威胁'+esc(t)+'</span>'}
+function sourceLink(u){if(!u)return '';return '<a class="src" href="'+esc(u)+'" target="_blank" rel="noopener">来源 ↗</a>'}
+function industryOfCustomer(name){if(/石油|石化|油田|油库|油气|LNG|化工/.test(name))return '石油石化';if(/燃气|天然气|煤气|热力|自来水|水务/.test(name))return '燃气/市政';if(/电力|电网|供电|电厂|发电|南网|国网/.test(name))return '电力';if(/环保|生态|环境|排放/.test(name))return '环保';if(/冶金|钢铁|焦化|有色|矿山|煤矿|冶炼/.test(name))return '冶金矿山';if(/住建|城管|市政|生命线|管廊|隧道|交通|消防/.test(name))return '城市生命线/管廊';if(/大学|学院|研究院|研究所|医院|政府/.test(name))return '其他';return '其他'}
+function extractCustomers(log){var text=log.desc||'',out=[],m=text.match(/(?:中标|入围|成交|候选|中标候选)[:：\s]*([^\s，,；;｜|]{2,80})/);if(!m)return out;var raw=m[1].replace(/^[的之是为]+/,'');raw.split(/(?=项目|采购|工程|框架|标段|物资|设备|系统|服务|公告|公示|候选|第一|第二|第[一二三四五]|\d{4}年|激光|检测仪|无人机|探测器|装置|仪表|监测|预警|监控|信息化|数字化|平台|云台|融合|在线|可燃|有毒|改造|更新|多组分|传感|矿用|本安|深冷|提效|安全套装|生命线业务|万元|\(|\（|\d)/)[0];raw.split(/[\/、,，和与及]+/).forEach(function(x){x=x.replace(/^(候选|中标|入围|成交)+|[的为与及]+$/g,'').trim();if(x.length<3||x.length>25)return;if(/^(候选|中标|项目|采购|工程|服务|设备|系统|本次|该|其|市本级|县级|省级|年)/.test(x))return;if(/候选|万元|中标|公示|公告|报价|公开采购|第[一二三四五]名|[（(]/.test(x))return;if(!/(公司|集团|燃气|天然气|油田|油库|电厂|发电|电网|大学|学院|研究院|设计院|局|厂|中心|管网|大队|支队|医院|矿|能源|化工|水务|电力|石油|银行|监狱|学校|站|所|园区|城管|住建)/.test(x))return;if(out.indexOf(x)<0)out.push(x)});return out.slice(0,4)}
+function boot(){fetch('index.html',{cache:'no-store'}).then(function(r){return r.text()}).then(function(s){var raw=extractArray(s,'companies');if(!raw)throw new Error('未找到公司数据');companies=new Function('return '+raw)();var manual={};try{manual=JSON.parse(localStorage.getItem('competitorLogs')||'{}')}catch(e){}
+allLogs=[];companies.forEach(function(c){(parseLogs(c)).forEach(function(l){allLogs.push(Object.assign({company:c},l))});(manual[c.id]||[]).forEach(function(l){allLogs.push({company:c,date:l.date||'',type:l.type||'其他',desc:l.desc||'',url:l.url||'',auto:false,ts:l.ts||Date.now()})})});allLogs.sort(function(a,b){return(b.ts||0)-(a.ts||0)});
+leads=[];var seen={};allLogs.forEach(function(l){if(!/中标|入围|成交|候选/.test(l.desc))return;extractCustomers(l).forEach(function(name){var key=name+'|'+l.company.id+'|'+l.date;if(seen[key])return;seen[key]=1;leads.push({name:name,industry:industryOfCustomer(name),region:regionOf(name)==='其他'?regionOf(l.company.location):regionOf(name),company:l.company.name,date:l.date||'未标注',desc:l.desc,url:l.url,ts:l.ts})})});
+initOptions();renderDyn();renderFamilies();renderMatrix();renderLeads();
+document.getElementById('meta').textContent='营销视图 · 公司 '+companies.length+' 家 · 动态 '+allLogs.length+' 条 · 客户线索 '+leads.length+' 条';
+}).catch(function(e){document.getElementById('meta').textContent='载入失败：'+e.message+'（请通过 GitHub Pages 域名访问）'})}
+function initOptions(){var ts={};allLogs.forEach(function(l){ts[l.type]=1});['中标','新品发布','招投标','专利','合作','融资','其他'].filter(function(k){return ts[k]}).forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=k;document.getElementById('dynType').appendChild(o)});
+INDUSTRIES.forEach(function(k){[['dynIndustry',k],['leadIndustry',k]].forEach(function(p){var o=document.createElement('option');o.value=k;o.textContent=k;document.getElementById(p[0]).appendChild(o)})});
+REGIONS.forEach(function(k){[['dynRegion',k],['leadRegion',k]].forEach(function(p){var o=document.createElement('option');o.value=k;o.textContent=k;document.getElementById(p[0]).appendChild(o)})});
+var ys={};allLogs.forEach(function(l){if(l.date)ys[l.date.slice(0,4)]=1});Object.keys(ys).sort().reverse().forEach(function(y){var o=document.createElement('option');o.value=y;o.textContent=y+' 年';document.getElementById('dynYear').appendChild(o)})}
+function switchView(v){document.querySelectorAll('.tab').forEach(function(t){t.classList.toggle('on',t.dataset.v===v)});['dyn','prod','map'].forEach(function(k){document.getElementById('view'+k.charAt(0).toUpperCase()+k.slice(1)).classList.toggle('on',k===v)})}
+function filteredDyn(){var key=document.getElementById('dynKey').value.trim().toLowerCase(),t=document.getElementById('dynType').value,ind=document.getElementById('dynIndustry').value,reg=document.getElementById('dynRegion').value,yr=document.getElementById('dynYear').value;return allLogs.filter(function(l){var c=l.company;if(t&&l.type!==t)return false;if(ind&&industriesOf(c).indexOf(ind)<0)return false;if(reg&&regionOf(c.location)!==reg)return false;if(yr&&l.date.slice(0,4)!==yr)return false;if(key){var hay=[l.desc,c.name,c.products,c.fields,l.date].join(' ').toLowerCase();if(hay.indexOf(key)<0)return false}return true})}
+function renderDyn(){var list=filteredDyn();document.getElementById('dynCount').textContent='共 '+list.length+' 条';var show=list.slice(0,dynLimit);document.getElementById('dynFeed').innerHTML=show.length?show.map(function(l){var cls=l.type==='中标'?'win':(l.type==='新品发布'?'new':'');return '<div class="item '+cls+'"><div class="top"><span class="date">'+esc(l.date||'时间未标注')+'</span>'+typeBadge(l.type)+'<span class="co">'+esc(l.company.name)+'</span>'+threatBadge(l.company.threat)+'</div><div class="desc">'+esc(l.desc)+sourceLink(l.url)+'</div></div>'}).join(''):'<div class="more">没有符合条件的动态</div>';document.getElementById('dynMore').style.display=list.length>dynLimit?'inline-block':'none'}
+function showMore(){dynLimit+=40;renderDyn()}
+function clearDyn(){['dynKey','dynType','dynIndustry','dynRegion','dynYear'].forEach(function(id){document.getElementById(id).value=''});dynLimit=30;renderDyn()}
+function familyOf(c){var p=String(c.products||'');for(var i=0;i<FAMILIES.length;i++){if(FAMILIES[i].re.test(p))return FAMILIES[i].k}return '其他产品'}
+function renderFamilies(){var key=document.getElementById('prodKey').value.trim().toLowerCase(),th=document.getElementById('prodThreat').value,groups={};companies.forEach(function(c){if(th&&c.threat!==th)return;if(key){var hay=[c.name,c.products,c.tech,c.fields].join(' ').toLowerCase();if(hay.indexOf(key)<0)return}var f=familyOf(c);(groups[f]=groups[f]||[]).push(c)});
+var html=FAMILIES.map(function(f){var arr=groups[f.k]||[];if(!arr.length)return '';arr.sort(function(a,b){var o={'高':0,'中':1,'低':2};return(o[a.threat]==null?3:o[a.threat])-(o[b.threat]==null?3:o[b.threat])});return '<div class="fam"><h3><span>'+esc(f.k)+'</span><span class="badge b-blue">'+arr.length+' 家</span></h3><div class="who">'+arr.slice(0,12).map(function(c){return '<label><input type="checkbox" data-id="'+c.id+'" '+(selected.indexOf(c.id)>=0?'checked':'')+' onchange="toggleCmp('+c.id+',this.checked)"> '+esc(c.name)+' <span class="badge '+({'高':'b-red','中':'b-amber','低':'b-green'}[c.threat]||'b-gray')+'">'+esc(c.threat||'')+'</span></label>'}).join('')+(arr.length>12?'<div>…另有 '+(arr.length-12)+' 家，可用上方关键词缩小范围</div>':'')+'</div></div>'}).join('');
+document.getElementById('families').innerHTML=html||'<div class="more">没有匹配的产品</div>';document.getElementById('prodHint').textContent='已选 '+selected.length+' / 4 家';renderCompare()}
+function toggleCmp(id,on){if(on){if(selected.length>=4){alert('最多对比 4 家');renderFamilies();return}selected.push(id)}else{selected=selected.filter(function(x){return x!==id})}renderCompare();document.getElementById('prodHint').textContent='已选 '+selected.length+' / 4 家'}
+function renderCompare(){var arr=selected.map(function(id){return companies.find(function(c){return c.id===id})}).filter(Boolean),box=document.getElementById('compareBox');if(!arr.length){box.innerHTML='<div class="more">请在上方产品族谱中勾选公司</div>';return}
+var rows=[['公司名称','name'],['总部','location'],['竞争层级','relation'],['威胁等级','threat'],['技术路线','tech'],['代表产品','products'],['产品种类','fields'],['上市','listed'],['专利数','patents']],html='<table class="cmp"><thead><tr><th>对比维度</th>'+arr.map(function(c){return '<th>'+esc(c.name)+'</th>'}).join('')+'</tr></thead><tbody>';
+rows.forEach(function(r){html+='<tr><th>'+r[0]+'</th>'+arr.map(function(c){var v=c[r[1]];if(r[1]==='patents'&&Array.isArray(v))v=v.length+(v.length?'条（见总表明细）':'');return '<td>'+esc(v||'未收录')+'</td>'}).join('')+'</tr>'});
+html+='<tr><th>最新动态</th>'+arr.map(function(c){var ls=parseLogs(c).slice(0,3);return '<td>'+(ls.length?ls.map(function(l){return '<div>· '+(l.date?l.date+' ':'')+esc(l.desc.slice(0,110))+(l.desc.length>110?'…':'')+sourceLink(l.url)+'</div>'}).join(''):'未收录')+'</td>'}).join('')+'</tr>';
+html+='<tr><th>官网</th>'+arr.map(function(c){return '<td>'+(c.website?'<a href="'+esc(c.website)+'" target="_blank" rel="noopener">访问官网 ↗</a>':'未收录')+'</td>'}).join('')+'</tr></tbody></table>';box.innerHTML=html}
+function renderMatrix(){var map={};INDUSTRIES.forEach(function(i){map[i]={};REGIONS.forEach(function(r){map[i][r]=[]})});companies.forEach(function(c){var r=regionOf(c.location);industriesOf(c).forEach(function(i){map[i][r].push(c)})});
+var h='<table class="matrix"><thead><tr><th>行业 \\ 地区</th>'+REGIONS.map(function(r){return '<th class="num">'+r+'</th>'}).join('')+'</tr></thead><tbody>';INDUSTRIES.forEach(function(i){h+='<tr><th>'+i+'</th>'+REGIONS.map(function(r){var a=map[i][r];return '<td class="cell '+(a.length?'':'zero')+'" onclick="showCell(\''+i+'\',\''+r+'\')" title="点击查看公司">'+a.length+'</td>'}).join('')+'</tr>'});h+='</tbody></table>';document.getElementById('matrixBox').innerHTML=h;window._matrix=map}
+function showCell(ind,reg){var arr=(window._matrix[ind]||{})[reg]||[];var box=document.getElementById('matrixDetail');if(!arr.length){box.innerHTML='<div class="more">该组合暂无收录公司</div>';return}var h='<div class="panel" style="margin:0;background:#fbfdff"><h2>'+esc(ind)+' · '+esc(reg)+'（'+arr.length+' 家）</h2>';h+=arr.slice(0,40).map(function(c){var ls=parseLogs(c).filter(function(l){return /中标|项目|采购/.test(l.desc)}).slice(0,2);return '<div class="item"><div class="top"><span class="co">'+esc(c.name)+'</span>'+threatBadge(c.threat)+'<span class="badge b-gray">'+esc(c.location)+'</span></div><div class="desc">产品：'+esc(c.products||'未收录')+'</div>'+(ls.length?'<div class="desc">'+ls.map(function(l){return '· '+esc(l.date+' '+l.desc.slice(0,130))+sourceLink(l.url)}).join('<br>')+'</div>':'')+'</div>'}).join('');if(arr.length>40)h+='<div class="more">仅显示前 40 家</div>';h+='</div>';box.innerHTML=h;box.scrollIntoView({behavior:'smooth',block:'nearest'})}
+function filteredLeads(){var key=document.getElementById('leadKey').value.trim().toLowerCase(),ind=document.getElementById('leadIndustry').value,reg=document.getElementById('leadRegion').value;return leads.filter(function(l){if(ind&&l.industry!==ind)return false;if(reg&&l.region!==reg)return false;if(key&&[l.name,l.company,l.desc].join(' ').toLowerCase().indexOf(key)<0)return false;return true})}
+function renderLeads(){var list=filteredLeads();document.getElementById('leadCount').textContent='共 '+list.length+' 条（自动提取，需核对）';document.getElementById('leadBody').innerHTML=list.slice(0,300).map(function(l){return '<tr><td><b>'+esc(l.name)+'</b></td><td><span class="badge b-blue">'+esc(l.industry)+'</span></td><td>'+esc(l.region)+'</td><td>'+esc(l.company)+'</td><td>'+esc(l.date)+'</td><td>'+esc(l.desc.slice(0,150))+(l.desc.length>150?'…':'')+'</td><td>'+sourceLink(l.url)+'</td></tr>'}).join('')||'<tr><td colspan="7">暂无符合条件的客户线索</td></tr>'}
+function exportLeads(){var rows=[['客户','行业','地区','中标方','时间','原文','来源']].concat(filteredLeads().map(function(l){return[l.name,l.industry,l.region,l.company,l.date,l.desc,l.url]}));var csv='\ufeff'+rows.map(function(r){return r.map(function(v){return '"'+String(v||'').replace(/"/g,'""')+'"'}).join(',')}).join('\r\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='客户线索清单.csv';a.click()}
+function doLogin(){var u=document.getElementById('loginUser').value.trim(),p=document.getElementById('loginPass').value.trim();if(u===LOGIN_USER&&p===LOGIN_PASS){sessionStorage.setItem('competitorLoggedIn','true');document.getElementById('loginOverlay').classList.add('hidden');document.getElementById('loginError').style.display='none'}else document.getElementById('loginError').style.display='block'}
+function doLogout(){sessionStorage.removeItem('competitorLoggedIn');document.getElementById('loginOverlay').classList.remove('hidden');document.getElementById('loginUser').value='';document.getElementById('loginPass').value=''}
+document.getElementById('loginPass').addEventListener('keydown',function(e){if(e.key==='Enter')doLogin()});
+if(sessionStorage.getItem('competitorLoggedIn')==='true')document.getElementById('loginOverlay').classList.add('hidden');
+boot();
+</script>
+</body>
+</html>
