@@ -476,6 +476,85 @@
   .login-error { color:var(--red); font-size:13px; text-align:center; margin-top:12px; display:none; }
   .logout-btn { background:#ffffff; border:1px solid rgba(37,99,235,0.24); color:#1b5e79; padding:6px 14px; border-radius:999px; font-size:12px; cursor:pointer; transition:background .2s, transform .15s, box-shadow .2s; font-weight:600; letter-spacing:0.4px; }
   .logout-btn:hover { background:var(--cyan-soft); color:var(--cyan); box-shadow:var(--glow-cyan); transform:translateY(-1px); }
+  /* ===== 营销工作视图 v31 ===== */
+  .mk-tabs{display:flex;gap:6px;margin:14px 0 16px;flex-wrap:wrap}
+  .mk-tab{border:1px solid var(--border);background:rgba(255,255,255,.72);color:var(--text-secondary);padding:9px 18px;border-radius:999px;cursor:pointer;font-size:13px;font-family:inherit;transition:.18s}
+  .mk-tab:hover{border-color:var(--primary);color:var(--primary)}
+  .mk-tab.on{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;box-shadow:var(--shadow-sm)}
+  .mk-view{display:none}
+  .mk-view.on{display:block}
+  .mk-card{background:rgba(255,255,255,.92);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:18px;margin-bottom:16px}
+  .mk-card h2{font-size:15px;margin:0 0 4px;font-weight:600;display:flex;align-items:center;gap:8px}
+  .mk-card h2::before{content:"";width:4px;height:15px;border-radius:3px;background:var(--primary)}
+  .mk-sub{font-size:12px;color:var(--text-secondary);margin:0 0 14px;line-height:1.7}
+  .mk-chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .mk-select,.mk-input{border:1px solid var(--border-strong);border-radius:9px;padding:8px 11px;font-size:12px;font-family:inherit;background:#fff;color:var(--text);outline:none}
+  .mk-select:focus,.mk-input:focus{border-color:var(--primary);box-shadow:var(--ring)}
+  .mk-input{width:230px}
+  .mk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+  .mk-prod{border:1px solid var(--border);border-radius:12px;padding:13px;background:linear-gradient(180deg,#fff,#f7fbff);transition:.18s;position:relative}
+  .mk-prod:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:rgba(37,99,235,.35)}
+  .mk-prod .mk-model{font-size:14px;font-weight:600;margin-bottom:3px}
+  .mk-prod .mk-co{font-size:12px;color:var(--text-secondary);margin-bottom:9px}
+  .mk-spec{display:inline-block;background:rgba(37,99,235,.07);border:1px solid rgba(37,99,235,.12);border-radius:6px;padding:2px 7px;font-size:11px;margin:0 5px 5px 0;color:#28456e}
+  .mk-foot{display:flex;justify-content:space-between;align-items:center;margin-top:9px;gap:8px}
+  .mk-src{font-size:11px;color:var(--primary);text-decoration:none}
+  .mk-time{font-size:11px;color:var(--text-tertiary)}
+  .mk-check{display:inline-flex;align-items:center;gap:5px;font-size:12px;cursor:pointer;color:var(--primary)}
+  .mk-cmp-wrap{overflow:auto;margin-top:6px}
+  .mk-cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:12px;background:#fff;border-radius:10px;overflow:hidden}
+  .mk-cmp th,.mk-cmp td{border-bottom:1px solid var(--border);border-right:1px solid var(--border);padding:9px 11px;vertical-align:top;text-align:left}
+  .mk-cmp thead th{background:rgba(37,99,235,.07);font-weight:600;position:sticky;top:0}
+  .mk-cmp tbody th{background:rgba(15,31,58,.035);font-weight:600;width:120px;white-space:nowrap;color:var(--text-secondary)}
+  .mk-cmp tr:last-child th,.mk-cmp tr:last-child td{border-bottom:none}
+  .mk-cmp td.diff{background:rgba(245,158,11,.10)}
+  .mk-empty{text-align:center;padding:22px;color:var(--text-tertiary);font-size:12px}
+  .mk-badge{display:inline-block;font-size:10px;padding:2px 6px;border-radius:5px;margin-left:6px;vertical-align:middle;font-weight:500}
+  .mk-badge.ok{background:rgba(16,185,129,.13);color:#0f766e}
+  .mk-badge.snap{background:rgba(245,158,11,.14);color:#b45309}
+  .mk-badge.fail{background:rgba(239,68,68,.12);color:#b91c1c}
+  .mk-btn{border:1px solid var(--border-strong);background:#fff;border-radius:9px;padding:8px 12px;font-size:12px;font-family:inherit;color:var(--primary);cursor:pointer}
+  .mk-btn:hover{background:rgba(37,99,235,.06)}
+  .mk-btn:disabled{opacity:.55;cursor:wait}
+  .mk-fetch{font-size:11px;color:var(--text-tertiary);margin-left:4px}
+  .mk-prod.live{border-color:rgba(16,185,129,.45)}
+  .mk-co-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:8px;max-height:330px;overflow:auto;padding:2px 4px 2px 2px}
+  .mk-co{border:1px solid var(--border);border-radius:9px;padding:9px 10px;background:#fff;cursor:pointer;font-size:12px;display:flex;gap:8px;align-items:flex-start}
+  .mk-co:hover{border-color:rgba(37,99,235,.4);background:#f8fbff}
+  .mk-co.on{border-color:var(--primary);background:rgba(37,99,235,.07)}
+  .mk-co input{margin-top:2px}
+  .mk-co .nm{font-weight:600;line-height:1.35}
+  .mk-co .sub{color:var(--text-tertiary);font-size:10px;margin-top:3px;line-height:1.4;word-break:break-all}
+  .mk-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+  .mk-kpi{border:1px solid var(--border);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.9)}
+  .mk-kpi .n{font-size:22px;font-weight:600;color:var(--primary);line-height:1.2;font-variant-numeric:tabular-nums}
+  .mk-kpi .l{font-size:11px;color:var(--text-secondary);margin-top:2px}
+  .mk-map{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:14px}
+  .mk-heat{border-collapse:separate;border-spacing:5px;width:100%;min-width:720px;table-layout:fixed;font-size:12px}
+  .mk-heat th{font-size:11px;color:var(--text-secondary);font-weight:600;text-align:center;padding:3px}
+  .mk-heat th.rowh{text-align:left;white-space:nowrap;width:116px}
+  .mk-cell{border-radius:9px;min-width:52px;height:44px;text-align:center;cursor:pointer;font-weight:600;font-variant-numeric:tabular-nums;transition:.16s;border:1px solid transparent}
+  .mk-cell:hover{transform:scale(1.06);box-shadow:var(--shadow-sm)}
+  .mk-cell.sel{outline:2px solid var(--primary);outline-offset:1px}
+  .mk-side{border-left:1px solid var(--border);padding-left:14px}
+  .mk-side h3{font-size:13px;margin:0 0 9px;font-weight:600}
+  .mk-rank{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:12px}
+  .mk-rank .idx{width:18px;height:18px;border-radius:6px;background:rgba(37,99,235,.10);color:var(--primary);text-align:center;line-height:18px;font-size:11px;font-weight:600;flex:none}
+  .mk-rank .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mk-rank .ct{color:var(--text-tertiary);font-size:11px}
+  .mk-bar{height:6px;border-radius:99px;background:rgba(37,99,235,.09);overflow:hidden;margin-top:3px}
+  .mk-bar i{display:block;height:100%;background:var(--primary);border-radius:99px}
+  .mk-tag{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11px;background:rgba(13,148,136,.10);color:var(--teal);white-space:nowrap}
+  .mk-tag.amber{background:rgba(245,158,11,.13);color:#b45309}
+  .mk-tag.red{background:var(--red-bg);color:var(--red)}
+  .mk-detail{margin-top:12px;border-top:1px dashed var(--border);padding-top:12px}
+  .mk-lead{max-width:100%;border-collapse:collapse;font-size:12px}
+  .mk-lead th{position:sticky;top:0;background:#f7fafd;font-size:11px;color:var(--text-secondary)}
+  .mk-lead td{font-size:12px;vertical-align:top}
+  .mk-lead td:nth-child(1){max-width:210px;font-weight:600}
+  .mk-lead td:nth-child(6){max-width:330px;color:var(--text-secondary)}
+  .mk-note{font-size:11px;color:var(--text-tertiary);margin-top:8px;line-height:1.7}
+  @media(max-width:900px){.mk-map{grid-template-columns:1fr}.mk-side{border-left:none;border-top:1px solid var(--border);padding:12px 0 0}.mk-input{width:100%}}
 </style>
 </head>
 <body data-page-node-id="3EsrnUrbosXc2vmFm5LwmW">
@@ -502,7 +581,7 @@
   <div class="header-top" data-page-node-id="XdKm7RtQ0C8KSi562nrh91">
     <div data-page-node-id="bTGRBLxepHSfVt3av6Sro5">
       <h1 data-page-node-id="T5CSkQCtk2kHaw3fkioQrg">激光气体检测行业 · 竞品跟踪库</h1>
-      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-10 15:05 ｜ 版本 v29 ｜ 专利/近期动态更新(2026.11-12)·打开自动同步最新版</div>
+      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-11 08:48 ｜ 版本 v31 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
     </div>
     <div style="display:flex; gap:8px; align-items:center;" data-page-node-id="CzYOWNHJSKetGCmayk28y4">
       <button class="logout-btn" onclick="doLogout()" data-page-node-id="ab3Z87hfR7JOshPUEpKXhw">退出登录</button>
@@ -510,6 +589,14 @@
   </div>
 </div>
 
+<div class="mk-tabs" id="mkTabs">
+  <button class="mk-tab on" data-v="main" onclick="mkSwitch('main')">竞品总表</button>
+  <button class="mk-tab" data-v="compare" onclick="mkSwitch('compare')">产品对比</button>
+  <button class="mk-tab" data-v="map" onclick="mkSwitch('map')">客户—行业地图</button>
+  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v31 · 2026-12-11</span>
+</div>
+
+<div id="viewMain" class="mk-view on">
 <div class="stats-bar" id="statsBar" data-page-node-id="ivFgKMvSWZBFc71hkK8nyb">
   <div class="stat-card" data-page-node-id="jVG36E1GIAAgsAEF8t3VQu"><div class="num" id="statTotal" data-page-node-id="4A5MkjdbwpgWYepIlLcslA">0</div><div class="label" data-page-node-id="6vT4F7UMHuyiRCiGtsOWHK">竞品总数</div></div>
   <div class="stat-card" data-page-node-id="oJF5THz7d2G8YE2ESeVsTN"><div class="num" id="statListed" data-page-node-id="CesC5F0O3y9D40pDBRYdQ9">0</div><div class="label" data-page-node-id="HrefiFrHEhiGCsk4SKHcUP">上市/挂牌</div></div>
@@ -568,6 +655,74 @@
 
 <div class="h-scrollbar-track" id="hScrollBar" data-page-node-id="DMHnckt9xSWzNb6Mlzf06R">
   <div class="h-scrollbar-content" id="hScrollContent" data-page-node-id="7h5DEw6uTrByUbCYtaQ2ZA"></div>
+</div>
+</div>
+
+<div id="viewCompare" class="mk-view">
+  <div class="mk-card">
+    <h2>① 选定产品品类</h2>
+    <p class="mk-sub">12 个细分品类。选定后，系统会去你勾选的厂家官网里自动发现该品类的最新对应产品，再抓取参数做横向对比。</p>
+    <div class="mk-chips">
+      <select id="mkCat" class="mk-select" onchange="mkOnCatChange()"></select>
+      <span id="mkCount" class="mk-sub" style="margin:0"></span>
+    </div>
+  </div>
+  <div class="mk-card">
+    <h2>② 勾选库内厂家（最多 4 家）</h2>
+    <p class="mk-sub">从 141 家竞品库里自由勾选，不限于预置型号。可按名称/地区/官网搜索，也可只看直接竞品或高威胁厂家。</p>
+    <div class="mk-chips">
+      <input id="mkCoKey" class="mk-input" placeholder="搜厂家名称 / 地区 / 官网域名" oninput="mkRenderCompanies()">
+      <select id="mkCoFilter" class="mk-select" onchange="mkRenderCompanies()">
+        <option value="">全部 141 家</option>
+        <option value="direct">只看直接竞品</option>
+        <option value="high">只看高威胁</option>
+        <option value="site">只看有官网的</option>
+      </select>
+      <span id="mkCoCount" class="mk-sub" style="margin:0"></span>
+      <button class="mk-btn" onclick="mkClearCo()">清空选择</button>
+    </div>
+    <div class="mk-co-grid" id="mkCompanyGrid"></div>
+  </div>
+  <div class="mk-card">
+    <h2>③ 抓取官网同类产品并对比</h2>
+    <p class="mk-sub" id="mkCmpHint">勾选厂家后点下面的按钮。绿色=官网抓取成功，橙色=离线快照/未列参数，红色=官网不可达或未发现对应产品。每个结果都带官网原文链接，对外用前请点开核对。</p>
+    <div class="mk-chips">
+      <button id="mkGrabBtn" class="mk-btn" onclick="mkGrab()">↻ 抓取官网并对比</button>
+      <button class="mk-btn" onclick="mkGrab(true)">强制重抓</button>
+      <span id="mkGrabStatus" class="mk-fetch"></span>
+    </div>
+    <div class="mk-cmp-wrap" id="mkCmpBox"><div class="mk-empty">尚未选择厂家</div></div>
+  </div>
+</div>
+<div id="viewMap" class="mk-view">
+  <div class="mk-kpis" id="mkKpis"></div>
+  <div class="mk-card">
+    <h2>行业 × 地区竞争热力</h2>
+    <p class="mk-sub">格子颜色越深，说明该行业/地区收录的竞品越多。点击格子查看公司与其项目动态；右侧是客户线索 Top 榜。</p>
+    <div class="mk-chips">
+      <select id="mkHeatRegion" class="mk-select" onchange="mkRenderHeat()"><option value="">全部地区</option></select>
+      <span class="mk-sub" style="margin:0">客户线索由中标公告自动提取，需点来源核对</span>
+    </div>
+    <div class="mk-map">
+      <div class="mk-cmp-wrap"><table class="mk-heat" id="mkHeat"></table></div>
+      <div class="mk-side" id="mkSide"></div>
+    </div>
+    <div class="mk-detail" id="mkDetail"></div>
+  </div>
+  <div class="mk-card">
+    <h2>客户线索清单</h2>
+    <div class="mk-chips">
+      <input id="mkLeadKey" class="mk-input" placeholder="客户 / 竞品 / 项目关键词" oninput="mkRenderLeads()">
+      <select id="mkLeadIndustry" class="mk-select" onchange="mkRenderLeads()"><option value="">全部行业</option></select>
+      <select id="mkLeadRegion" class="mk-select" onchange="mkRenderLeads()"><option value="">全部地区</option></select>
+      <button class="btn btn-outline btn-xs" onclick="mkExportLeads()">导出 CSV</button>
+      <span class="mk-sub" id="mkLeadCount" style="margin:0"></span>
+    </div>
+    <div class="mk-cmp-wrap" style="max-height:520px">
+      <table class="mk-lead"><thead><tr><th>客户 / 项目方</th><th>行业</th><th>地区</th><th>中标方</th><th>时间</th><th>原文片段</th><th>来源</th></tr></thead><tbody id="mkLeadBody"></tbody></table>
+    </div>
+    <div class="mk-note">地区优先取客户名称中的省份/城市，识别不到则用中标竞品总部地区作参考；客户名称为启发式抽取，对外引用请核对来源原文。</div>
+  </div>
 </div>
 
 <div class="footer" data-page-node-id="yQD6qFFhjgRKOgHfYGXdnY">
@@ -1633,7 +1788,7 @@ function closeLogModal() {
 }
 // ===== 专利明细弹窗 =====
 function openPatentModal(id) {
-  const c = companies.find(function(x){ return x.id===id; });
+  const c = companies.find(function(x){ return String(x.id)===String(id); });
   const list = patentData[id] || [];
   document.getElementById('patentModalTitle').textContent = c.name + ' · 代表专利（最近'+list.length+'条）';
   const container = document.getElementById('patentList');
@@ -1719,7 +1874,7 @@ function parseDynamicsLogs(company) {
     });
 }
 function getMergedLogs(id) {
-  var c = companies.find(function(x){ return x.id===id; });
+  var c = companies.find(function(x){ return String(x.id)===String(id); });
   var auto = c ? parseDynamicsLogs(c) : [];
   var manual = (logs[id] || []).map(function(l){ return Object.assign({}, l, {manual:true}); });
   return auto.concat(manual).sort(function(a,b){ return (b.ts||0) - (a.ts||0); });
@@ -1818,7 +1973,7 @@ document.getElementById('loginPass').addEventListener('keydown', function(e) { i
 document.getElementById('loginUser').addEventListener('keydown', function(e) { if(e.key==='Enter') doLogin(); });
 
 // ===== 头部版本戳：便于核对是否最新版（缓存自检） =====
-var BUILD_TIME = '2026-12-10 15:05';  // 数据更新时间（每次部署时更新，精确到分钟）
+var BUILD_TIME = '2026-12-11 08:48';  // 数据更新时间（每次部署时更新，精确到分钟）
 function updateHeaderMeta() {
   var rivals = companies.length;
   var CY = new Date().getFullYear();
@@ -1833,7 +1988,7 @@ function updateHeaderMeta() {
   });
   var el = document.getElementById('headerMeta');
   if(!el) return;
-  el.innerHTML = '数据更新：'+BUILD_TIME+' ｜ 版本 v29 ｜ 竞品 '+rivals+' 家 ｜ 近期动态(本年) '+entries+' 条 ｜ 带可点击来源 '+withSrc+' 条';
+  el.innerHTML = '数据更新：'+BUILD_TIME+' ｜ 版本 v31 ｜ 竞品 '+rivals+' 家 ｜ 近期动态(本年) '+entries+' 条 ｜ 带可点击来源 '+withSrc+' 条';
 }
 
 // ===== INIT =====
@@ -1943,7 +2098,7 @@ document.addEventListener('keydown', function(e) {
 
 // ===== 自动版本同步：探测线上版本，落后则无感重载最新页面（免手动清缓存） =====
 (function(){
-  var LOCAL_BUILD = '2026-12-10 15:05';
+  var LOCAL_BUILD = '2026-12-11 08:48';
   try{
     fetch('version.json?t=' + Date.now(), {cache:'no-store', method:'GET'})
       .then(function(r){ return r.json(); })
@@ -1958,6 +2113,71 @@ document.addEventListener('keydown', function(e) {
   }catch(e){}
 })();
 
+</script>
+<script>
+/* ===== 营销工作视图 v31 ===== */
+var MK_CATALOG=[{"key":"hand","name":"手持激光甲烷遥测仪","items":[{"id":"h1","cid":3,"model":"HRLD600","src":"https://hanwei.cn/safe_detail_9/HRLD600.html","srcName":"汉威官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","量程":"0–100000 ppm·m","遥测距离":"0–150 m","响应时间":"T90<0.05 s","防护等级":"IP66","防爆等级":"Ex ib IIB T4 Gb"}},{"id":"h2","cid":3,"model":"HRLD300","src":"https://www.hanwei.cn/safe_detail_9/486.html","srcName":"汉威官网","specs":{"检测气体":"CH₄","量程":"0–100000 ppm·m","遥测距离":"0–100 m","响应时间":"T90<0.1 s","防护等级":"IP66","防爆等级":"Ex ib IIB T4 Gb"}},{"id":"h3","cid":4,"model":"ARD2000","src":"https://www.qdallred.com/Remote_Methane_Leak_Detector5.html","srcName":"澳瑞德官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","响应时间":"<0.1 s","防护等级":"IP66"}},{"id":"h4","cid":4,"model":"ARD2100","src":"https://www.qdallred.com/Remote_Methane_Leak_Detector6.html","srcName":"澳瑞德官网","specs":{}},{"id":"h5","cid":4,"model":"ARD3000","src":"https://www.qdallred.com/Remote_Methane_Leak_Detector.html","srcName":"澳瑞德官网","specs":{"遥测距离":"200 m","灵敏度":"2.5 ppm·m","响应时间":"0.05 s","续航":"≥12 h","防护等级":"IP66","备注":"官网文章数据，待规格书确认"}},{"id":"h6","cid":4,"model":"ARD4000","src":"https://www.qdallred.com/Remote_Methane_Leak_Detector1.html","srcName":"澳瑞德官网","specs":{}},{"id":"h7","cid":4,"model":"ARD4100","src":"https://www.qdallred.com/Remote_Methane_Leak_Detector3.html","srcName":"澳瑞德官网","specs":{}},{"id":"h8","cid":5,"model":"YZ-RX-Pro","src":"https://dlyizhuo.com/productinfo/3295748.html","srcName":"易卓官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","量程":"0–100000 ppm·m","响应时间":"≤0.05 s","防护等级":"IP66","防爆等级":"Ex ib IIC T4 Gb","传感器寿命":"≥10 年"}},{"id":"h9","cid":7,"model":"JJ150B / JJY150","src":"https://mp.weixin.qq.com/s?__biz=MzkwMzY1NjIyOA==&mid=2247483671&idx=1&sn=6c334e1fdaf9e09a8b3b45e88a614001","srcName":"斯耐尔官方公众号","specs":{"遥测距离":"150 m（宣传可达 200 m）","响应时间":"0.015 s","续航":">20 h","传感器寿命":"10 年"}},{"id":"h10","cid":28,"model":"M10 便携式激光甲烷乙烷检测仪","src":"https://www.ruyangkeji.com/","srcName":"如阳官网首页","specs":{"检测气体":"CH₄ / C₂H₆"}}]},{"key":"mini","name":"微型 / 轻量手持遥测仪","items":[{"id":"m1","cid":3,"model":"HRLD100mini","src":"https://hanwei.cn/safe_detail_8/600.html","srcName":"汉威官网","specs":{"检测气体":"CH₄","量程":"0–99999 ppm·m","遥测距离":"0–20 m","响应时间":"T90<0.5 s","防护等级":"IP68","防爆等级":"Ex ib IIC T4 Gb","续航":"8 h","重量":"<200 g","传感器寿命":"10 年"}},{"id":"m2","cid":4,"model":"ARD-MINI","src":"https://www.qdallred.com/Remote_Methane_Leak_Detector4.html","srcName":"澳瑞德官网","specs":{"遥测距离":"60 m（ARD MINI2 为 30 m）","灵敏度":"5 ppm·m","响应时间":"0.05 s","防护等级":"IP68","重量":"0.26 kg"}},{"id":"m3","cid":5,"model":"YZ-RX-Mini","src":"https://dlyizhuo.com/productinfo/3295748.html","srcName":"易卓产品中心","specs":{},"note":"官网产品中心收录，详情页链接待核"},{"id":"m4","cid":5,"model":"YZ-RX-Air","src":"https://dlyizhuo.com/productinfo/3295748.html","srcName":"易卓产品中心","specs":{},"note":"官网产品中心收录，详情页链接待核"},{"id":"m5","cid":5,"model":"YZ-RX-Ultra","src":"https://dlyizhuo.com/productinfo/3295748.html","srcName":"易卓产品中心","specs":{},"note":"官网宣称超远检测距离，详情页链接待核"}]},{"key":"pump","name":"泵吸式激光气体检测仪（定量）","items":[{"id":"p1","cid":5,"model":"YZ-PSX-T12","src":"https://dlyizhuo.com/productinfo/3295752.html","srcName":"易卓官网","specs":{"检测气体":"CH₄ / C₂H₆","量程":"CH₄ 0–100000 ppm / C₂H₆ 0–30000 ppm","灵敏度":"1 ppm","响应时间":"≤0.1 s","防护等级":"IP66","防爆等级":"Ex ib IIB T4 Gb","续航":">10 h"}},{"id":"p2","cid":5,"model":"YZ-PSX-T1","src":"https://dlyizhuo.com/cpjs","srcName":"易卓产品中心","specs":{}},{"id":"p3","cid":3,"model":"PLD6 泵吸式全量程激光便携仪","src":"https://www.hanwei.cn/safe_detail_9/HRLD600.html","srcName":"汉威产品列表","specs":{},"note":"列表页收录，详情页链接待核"},{"id":"p4","cid":4,"model":"AXD1000 泵吸式激光甲乙烷检测仪","src":"https://www.qdallred.com/products-106-1.html","srcName":"澳瑞德产品中心","specs":{}}]},{"key":"ethane","name":"乙烷辨识 / 气源辨识仪","items":[{"id":"e1","cid":3,"model":"EGC200 乙烷辨识仪","src":"https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器","srcName":"汉威产品列表","specs":{}},{"id":"e2","cid":1,"model":"G10E 乙烷辨识仪","src":"http://www.ailf.com.cn/","srcName":"埃尔法官网首页","specs":{}},{"id":"e3","cid":5,"model":"YZ-MP-M1/M12 微量激光甲乙烷分析模块","src":"http://dlyizhuo.com/productinfo/3294810.html","srcName":"易卓官网","specs":{}}]},{"key":"vehicle","name":"PPB 级车载 / 移动巡检系统","items":[{"id":"v1","cid":1,"model":"A20 PPB 天然气泄漏监测车","src":"https://www.ailf.com.cn/index.php?c=show&id=23","srcName":"埃尔法官网","specs":{"检测气体":"CH₄ / C₂H₆","灵敏度":"CH₄ 1 ppb / C₂H₆ 0.5 ppb","响应时间":"1 s","定位精度":"<1 m","工作温度":"−20~60 ℃"}},{"id":"v2","cid":28,"model":"S800 激光甲烷乙烷泄漏检测车","src":"https://ruyangkeji.com/xinwendongtai/xingyexinwen/360.html","srcName":"如阳官网","specs":{"检测气体":"CH₄ / C₂H₆","量程":"CH₄ 0–50000 ppm / C₂H₆ 0–10000 ppm","巡检速度":"0–30 km/h（允许 50 km/h）","响应时间":"激光 0.1 s / 整车 3 s","备注":"官网不同文章口径不一，需索取规格书"}},{"id":"v3","cid":4,"model":"AFD3100 PPB 级便携式天然气巡检系统","src":"https://www.qdallred.com/PPBjigaojingzhunbianxieshitianranqixunjianxitong.html","srcName":"澳瑞德官网","specs":{}},{"id":"v4","cid":3,"model":"VMLD700ⅡPro 车载激光气体遥测仪","src":"https://www.hanwei.cn/safe_detail_9/VMLD700-2-Pro.html","srcName":"汉威官网","specs":{}},{"id":"v5","cid":1,"model":"G20V PPB 检测仪","src":"http://www.ailf.com.cn/","srcName":"埃尔法官网首页","specs":{}},{"id":"v6","cid":1,"model":"C10 手持全量程检测仪","src":"http://www.ailf.com.cn/","srcName":"埃尔法官网首页","specs":{}}]},{"key":"ev","name":"电动车 / 手推车巡检","items":[{"id":"x1","cid":4,"model":"AFD3200 PPB 级电动车巡检系统","src":"https://www.qdallred.com/PPBjigaojingzhundiandongchetianranqixielouxunjianxitong.html","srcName":"澳瑞德官网","specs":{}},{"id":"x2","cid":28,"model":"KS100 系列电动车巡检","src":"https://www.ruyangkeji.com/","srcName":"如阳官网首页","specs":{}},{"id":"x3","cid":28,"model":"C200mini 电动巡检车","src":"https://www.ruyangkeji.com/","srcName":"如阳官网首页","specs":{}},{"id":"x4","cid":1,"model":"A10 激光巡检车","src":"http://www.ailf.com.cn/","srcName":"埃尔法官网首页","specs":{}}]},{"key":"uav","name":"无人机载激光甲烷检测","items":[{"id":"u1","cid":1,"model":"U10 巡检无人机","src":"http://www.ailf.com.cn/","srcName":"埃尔法官网首页","specs":{}},{"id":"u2","cid":1,"model":"U20 巡检无人机","src":"http://www.ailf.com.cn/","srcName":"埃尔法官网首页","specs":{}},{"id":"u3","cid":28,"model":"无人机载激光遥测仪","src":"https://www.ruyangkeji.com/","srcName":"如阳官网首页","specs":{}},{"id":"u4","cid":3,"model":"无人机激光遥测仪","src":"https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器","srcName":"汉威产品列表","specs":{}}]},{"key":"ptz","name":"云台式 / 扫描式激光甲烷监测","items":[{"id":"t1","cid":3,"model":"FRLD200 云台扫描式激光甲烷探测器","src":"https://hanwei.cn/safe_detail_3/706.html","srcName":"汉威官网","specs":{"检测气体":"CH₄","量程":"0–50000 ppm·m","遥测距离":"100 m","响应时间":"T90≤0.05 s","防护等级":"不锈钢壳体","防爆等级":"隔爆型","摄像机":"400 万像素"}},{"id":"t2","cid":5,"model":"YZ-PTX-Opti 云台式激光甲烷探测器","src":"https://dlyizhuo.com/productinfo/3295743.html","srcName":"易卓官网","specs":{"检测气体":"CH₄","量程":"0–100000 ppm·m","遥测距离":"≤150 m","灵敏度":"5 ppm·m","响应时间":"≤0.05 s","防护等级":"IP68","防爆等级":"Exd IIC T6 Gb","传感器寿命":"≥10 年"}},{"id":"t3","cid":4,"model":"AFD1000 云台固定式激光甲烷遥测系统","src":"https://www.qdallred.com/PTZ_Laser_Methane_Monitoring_System.html","srcName":"澳瑞德官网","specs":{}},{"id":"t4","cid":4,"model":"车载激光巡检云台","src":"https://www.qdallred.com/chezai.html","srcName":"澳瑞德官网","specs":{"遥测距离":"150 m","灵敏度":"5 ppm","响应时间":"0.05 s","云台":"水平 360° / 垂直 −45°~+90°"}}]},{"key":"fixed","name":"固定式 / 在线激光气体监测","items":[{"id":"f1","cid":4,"model":"AFD2000 固定式激光甲烷监测仪","src":"https://www.qdallred.com/PTZ_Laser_Methane_Monitoring_System2.html","srcName":"澳瑞德官网","specs":{}},{"id":"f2","cid":3,"model":"XT-OPGD1000II 开路探测器","src":"https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器","srcName":"汉威产品列表","specs":{}},{"id":"f3","cid":3,"model":"LiGAS600 激光气体分析仪","src":"https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器","srcName":"汉威产品列表","specs":{}},{"id":"f4","cid":71,"model":"MODEL 4030Ex 工业 TDLAS 分析仪","src":"https://www.chsdl.com/","srcName":"雪迪龙官网首页","specs":{}},{"id":"f5","cid":84,"model":"RLGD-100 / LGRS-100 激光甲烷检测仪","src":"https://www.fpi-inc.com/","srcName":"聚光科技官网首页","specs":{}},{"id":"f6","cid":44,"model":"MIC-600 固定式气体探测器","src":"https://www.yiyuntian.com/","srcName":"逸云天官网首页","specs":{}}]},{"key":"home","name":"家用激光可燃气体探测器","items":[{"id":"g1","cid":57,"model":"JT-AM5301-JG","src":"https://www.gassensor.com.cn/homealarm/info_itemid_2007.html","srcName":"四方光电官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","量程":"0–100%LEL","精度":"±3%LEL","报警设定":"10%LEL（可调）","通信":"NB-IoT","寿命":"10 年","尺寸":"112×112×34 mm"}},{"id":"g2","cid":59,"model":"JTM-732G（带屏）","src":"https://www.heiman.com.cn/product?id=168&type=detail","srcName":"海曼官网","specs":{"检测气体":"CH₄ + CO","检测原理":"TDLAS + 电化学","量程":"CH₄ 0–20%LEL","报警设定":"CH₄ 10%LEL / CO 150 ppm","通信":"4G Cat.1","寿命":"10 年","尺寸":"133.8×90.2×38.25 mm"}},{"id":"g3","cid":59,"model":"JTM-732S（不带屏）","src":"https://www.heiman.com.cn/product?id=168&type=detail","srcName":"海曼官网","specs":{"检测气体":"CH₄ + CO","报警设定":"CH₄ 8%LEL / CO 150 ppm","预热":"约 30 s","通信":"无联网"}},{"id":"g4","cid":59,"model":"JT-732 激光款","src":"https://www.heiman.com.cn/blog/?type=detail&id=51","srcName":"海曼官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","通信":"4G Cat.1"}},{"id":"g5","cid":60,"model":"JT-HD3030/LJ","src":"https://www.cce-china.com/products/25.html","srcName":"驰诚官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","通信":"4G Cat.1 + BLE 5.0","寿命":"10 年","供电":"AC220V±15%"}},{"id":"g6","cid":60,"model":"JT-HD3050","src":"https://www.cce-china.com/products/68.html","srcName":"驰诚官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","量程":"0–100%LEL","通信":"4G Cat.1","寿命":"10 年","认证":"CCC / GB15322.2-2019"}}]},{"key":"module","name":"激光气体传感器 / 模组","items":[{"id":"s1","cid":57,"model":"Gasboard-2501 激光甲烷传感器","src":"https://www.gassensor.com.cn/MethaneSensor/info_itemid_1302.html","srcName":"四方光电官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","通信":"TTL"}},{"id":"s2","cid":57,"model":"Gasboard-2502 激光甲烷传感器","src":"https://www.gassensor.com.cn/MethaneSensor/info_itemid_1303.html","srcName":"四方光电官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","通信":"TTL"}},{"id":"s3","cid":57,"model":"GT-2501-05H 船用激光甲烷传感器","src":"https://www.gassensor.com.cn/MethaneSensor/info_itemid_2595.html","srcName":"四方光电官网","specs":{"检测气体":"CH₄","检测原理":"TDLAS","通信":"RS-485"}},{"id":"s4","cid":57,"model":"Gasboard-2501-05F 低功耗传感器","src":"https://gassensor.com.cn/MethaneSensor/list.html","srcName":"四方光电产品列表","specs":{}},{"id":"s5","cid":5,"model":"YZ-MF-100L 点式激光甲烷探头","src":"http://dlyizhuo.com/productinfo/3295751.html","srcName":"易卓官网","specs":{}},{"id":"s6","cid":5,"model":"YZ-MR-Mini / MR-Pro 遥测模块","src":"http://dlyizhuo.com/productinfo/3295750.html","srcName":"易卓官网","specs":{}},{"id":"s7","cid":5,"model":"YZ-MR-Air 遥测模块","src":"http://dlyizhuo.com/productinfo/318270.html","srcName":"易卓官网","specs":{}},{"id":"s8","cid":66,"model":"激光气体传感器模组","src":"https://www.singoan.com/","srcName":"深国安官网首页","specs":{}}]},{"key":"fiber","name":"光纤 / 多通道气体检测","items":[{"id":"r1","cid":3,"model":"多通道光纤激光气体检测仪","src":"https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器","srcName":"汉威产品列表","specs":{}},{"id":"r2","cid":5,"model":"YZ-TRX-Extra 开路式激光甲烷探测器","src":"https://dlyizhuo.com/productinfo/3295743.html","srcName":"易卓产品中心","specs":{},"note":"产品中心收录，详情页链接待核"}]}];
+var MK_IND=['燃气/市政','石油石化','电力','环保','冶金矿山','城市生命线/管廊','其他'];
+var MK_REG=['华北','华东','华南','华中','西南','西北','东北','其他'];
+var MK_PROV={'北京':'华北','天津':'华北','河北':'华北','山西':'华北','内蒙古':'华北','上海':'华东','江苏':'华东','浙江':'华东','安徽':'华东','福建':'华东','江西':'华东','山东':'华东','广东':'华南','广西':'华南','海南':'华南','河南':'华中','湖北':'华中','湖南':'华中','重庆':'西南','四川':'西南','云南':'西南','贵州':'西南','陕西':'西北','甘肃':'西北','青海':'西北','宁夏':'西北','新疆':'西北','辽宁':'东北','吉林':'东北','黑龙江':'东北','广州':'华南','深圳':'华南','珠海':'华南','佛山':'华南','东莞':'华南','高州':'华南','南宁':'华南','杭州':'华东','宁波':'华东','南京':'华东','苏州':'华东','合肥':'华东','济南':'华东','青岛':'华东','福州':'华东','厦门':'华东','南昌':'华东','扬州':'华东','湖州':'华东','武汉':'华中','长沙':'华中','郑州':'华中','成都':'西南','昆明':'西南','贵阳':'西南','西安':'西北','银川':'西北','兰州':'西北','固原':'西北','榆林':'西北','大庆':'东北','哈尔滨':'东北','沈阳':'东北','大连':'东北','长春':'东北'};
+var MK_STATIC=!/^(127.0.0.1|localhost)$/.test(location.hostname),mkSel={},MK_DISC={},MK_LIVE={},MK_CACHE={},mkApiOK=true,mkLeads=[],mkReady=false,mkCell=null;
+function mkEsc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function mkRegion(s){s=String(s||'');for(var k in MK_PROV){if(s.indexOf(k)>=0)return MK_PROV[k]}return '其他'}
+function mkIndustries(c){var t=[c.fields,c.products,c.tech].join(' '),r=[];if(/石油|石化|油气|油田|油库|LNG|化工|加油|储运/.test(t))r.push('石油石化');if(/燃气|天然气|市政|管网|煤气|民用|家用|户内/.test(t))r.push('燃气/市政');if(/电力|电网|供电|电厂|输电|变电/.test(t))r.push('电力');if(/环保|生态|环境|水务|排放|温室气体/.test(t))r.push('环保');if(/冶金|钢铁|焦化|有色|矿山|煤矿|铸造|冶炼/.test(t))r.push('冶金矿山');if(/生命线|管廊|隧道|地下空间|城市安全|消防/.test(t))r.push('城市生命线/管廊');return r.length?r:['其他']}
+function mkCustInd(n){if(/石油|石化|油田|油库|油气|LNG|化工/.test(n))return '石油石化';if(/燃气|天然气|煤气|热力|自来水|水务/.test(n))return '燃气/市政';if(/电力|电网|供电|电厂|发电|南网|国网/.test(n))return '电力';if(/环保|生态|环境|排放/.test(n))return '环保';if(/冶金|钢铁|焦化|有色|矿山|煤矿|冶炼/.test(n))return '冶金矿山';if(/住建|城管|市政|生命线|管廊|隧道|交通|消防/.test(n))return '城市生命线/管廊';if(/大学|学院|研究院|研究所|医院|政府/.test(n))return '其他';return '其他'}
+function mkExtract(log){var text=log.desc||'',out=[],m=text.match(/(?:中标|入围|成交|候选|中标候选)[:：\s]*([^\s，,；;｜|]{2,80})/);if(!m)return out;var raw=m[1].replace(/^[的之是为]+/,'');raw=raw.split(/(?=项目|采购|工程|框架|标段|物资|设备|系统|服务|公告|公示|候选|第一|第二|第[一二三四五]|\d{4}年|激光|检测仪|无人机|探测器|装置|仪表|监测|预警|监控|信息化|数字化|平台|云台|融合|在线|可燃|有毒|改造|更新|多组分|传感|矿用|本安|深冷|提效|安全套装|生命线业务|万元|\(|\（|\d)/)[0];raw.split(/[\/、,，和与及]+/).forEach(function(x){x=x.replace(/^(候选|中标|入围|成交)+|[的为与及]+$/g,'').trim();if(x.length<3||x.length>25)return;if(/^(候选|中标|项目|采购|工程|服务|设备|系统|本次|该|其|市本级|县级|省级|年)/.test(x))return;if(/候选|万元|中标|公示|公告|报价|公开采购|第[一二三四五]名|[（(]/.test(x))return;if(!/(公司|集团|燃气|天然气|油田|油库|电厂|发电|电网|大学|学院|研究院|设计院|局|厂|中心|管网|大队|支队|医院|矿|能源|化工|水务|电力|石油|银行|监狱|学校|站|所|园区|城管|住建)/.test(x))return;if(out.indexOf(x)<0)out.push(x)});return out.slice(0,4)}
+function mkBuildLeads(){var seen={};mkLeads=[];companies.forEach(function(c){getMergedLogs(c.id).forEach(function(l){if(!/中标|入围|成交|候选/.test(l.desc))return;mkExtract(l).forEach(function(name){var key=name+'|'+c.id+'|'+l.date;if(seen[key])return;seen[key]=1;var rg=mkRegion(name);mkLeads.push({name:name,ind:mkCustInd(name),region:rg==='其他'?mkRegion(c.location):rg,company:c.name,date:l.date||'未标注',desc:l.desc,url:l.url,ts:l.ts||0})})})});mkLeads.sort(function(a,b){return(b.ts||0)-(a.ts||0)})}
+function mkRenderKpis(){var inds={},regs={},hi=0;mkLeads.forEach(function(l){inds[l.ind]=1;regs[l.region]=1;var c=companies.find(function(x){return x.name===l.company});if(c&&c.threat==='高')hi++});var vals=[[mkLeads.length,'客户线索总数'],[Object.keys(inds).length,'覆盖行业'],[Object.keys(regs).length,'覆盖地区'],[hi,'高威胁竞品相关线索']];document.getElementById('mkKpis').innerHTML=vals.map(function(v){return '<div class="mk-kpi"><div class="n">'+v[0]+'</div><div class="l">'+v[1]+'</div></div>'}).join('')}
+function mkSwitch(v){['main','compare','map'].forEach(function(k){var el=document.getElementById('view'+k.charAt(0).toUpperCase()+k.slice(1));if(el)el.classList.toggle('on',k===v)});document.querySelectorAll('#mkTabs .mk-tab').forEach(function(t){t.classList.toggle('on',t.dataset.v===v)});if(v==='compare'&&!mkReady){mkInit()}if(v==='map'&&!mkReady){mkInit()}window.scrollTo({top:0,behavior:'smooth'})}
+function mkInit(){mkReady=true;var sel=document.getElementById('mkCat');MK_CATALOG.forEach(function(g){var o=document.createElement('option');o.value=g.key;o.textContent=g.name;sel.appendChild(o)});['mkHeatRegion','mkLeadRegion'].forEach(function(id){MK_REG.forEach(function(r){var o=document.createElement('option');o.value=r;o.textContent=r;document.getElementById(id).appendChild(o)})});MK_IND.forEach(function(i){var o=document.createElement('option');o.value=i;o.textContent=i;document.getElementById('mkLeadIndustry').appendChild(o)});mkBuildLeads();mkRenderKpis();mkRenderCompanies();mkOnCatChange();mkRenderHeat();mkRenderLeads();mkLoadFetch()}
+function mkCat(){return MK_CATALOG.filter(function(g){return g.key===document.getElementById('mkCat').value})[0]||MK_CATALOG[0]}
+function mkOnCatChange(){var g=mkCat();document.getElementById('mkCount').textContent='已选品类：'+g.name+'（目录已收录 '+g.items.length+' 款）';Object.keys(MK_DISC).forEach(function(k){delete MK_DISC[k]});mkRenderCompanies();mkRenderCompare()}
+function mkCoList(){var q=(document.getElementById('mkCoKey').value||'').trim().toLowerCase(),f=document.getElementById('mkCoFilter').value;return companies.filter(function(c){if(f==='direct'&&c.relation!=='直接竞品')return false;if(f==='high'&&c.threat!=='高')return false;if(f==='site'&&!c.website)return false;if(q&&[c.name,c.location,c.website,c.products].join(' ').toLowerCase().indexOf(q)<0)return false;return true})}
+function mkRenderCompanies(){var list=mkCoList(),box=document.getElementById('mkCompanyGrid');document.getElementById('mkCoCount').textContent='显示 '+list.length+' 家 · 已勾选 '+Object.keys(mkSel).filter(function(k){return mkSel[k]}).length+' 家';box.innerHTML=list.map(function(c){var on=!!mkSel[c.id];return '<label class="mk-co'+(on?' on':'')+'"><input type="checkbox" '+(on?'checked':'')+' onchange="mkToggleCo(\''+c.id+'\',this.checked)"><span><span class="nm">'+mkEsc(c.name)+'</span><span class="sub">'+mkEsc(c.location||'')+' · '+mkEsc(c.threat||'未评估')+'威胁 · '+mkEsc(c.relation||'')+(c.website?'<br>'+mkEsc(String(c.website).replace(/^https?:\/\//,'').slice(0,34)):'<br>未收录官网')+'</span></span></label>'}).join('')||'<div class="mk-empty">没有匹配的厂家</div>'}
+function mkToggleCo(id,on){if(on){var n=Object.keys(mkSel).filter(function(x){return mkSel[x]}).length;if(n>=4){alert('最多同时对比 4 家');mkRenderCompanies();return}mkSel[id]=true}else mkSel[id]=false;delete MK_DISC[id];mkRenderCompanies();mkRenderCompare()}
+function mkClearCo(){mkSel={};MK_DISC={};mkRenderCompanies();mkRenderCompare();document.getElementById('mkGrabStatus').textContent=''}
+function mkLoadFetch(){fetch('products.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.records)MK_LIVE=d.records}).catch(function(){});fetch('discovered.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.records){MK_CACHE=d.records;mkRenderCompare();document.getElementById('mkGrabStatus').textContent='预生成官网发现缓存：'+(d.fetchedAt||'')}}).catch(function(){})}
+function mkFallback(c,g){var it=(g.items||[]).filter(function(x){return String(x.cid)===String(c.id)})[0];if(!it)return null;return {status:'snapshot',name:it.model,url:it.src,srcName:it.srcName,specs:it.specs||{},steps:['预置目录快照，未现场抓取']}}
+function mkGrab(force){
+  var cids=Object.keys(mkSel).filter(function(k){return mkSel[k]}),st=document.getElementById('mkGrabStatus');
+  if(!cids.length){st.textContent='请先在上方勾选厂家';return}
+  if(!mkApiOK||MK_STATIC||location.protocol==='file:'){mkRenderCompare();st.textContent=Object.keys(MK_CACHE).length?'静态版：使用预生成的官网发现缓存（运行 node discover_cache.mjs 更新）':'静态发布版不支持浏览器直连官网；请运行 node discover_cache.mjs 生成缓存';return}
+  var g=mkCat(),btn=document.getElementById('mkGrabBtn');btn.disabled=true;st.textContent='正在去 '+cids.length+' 家官网发现该品类产品…';
+  var i=0,done=0,fail=0;
+  function task(){
+    if(i>=cids.length){
+      btn.disabled=false;mkRenderCompare();
+      st.textContent='完成 '+done+' 家'+(fail?'，'+fail+' 家未抓到（已保留快照或标注）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
+      return;
+    }
+    var id=cids[i++],c=companies.filter(function(x){return String(x.id)===String(id)})[0]||{},site=c.website;
+    if(!site){MK_DISC[id]={status:'fail',name:'',url:'',specs:{},steps:['该厂家未收录官网'],fetchedAt:''};fail++;task();return}
+    var u='api/discover?site='+encodeURIComponent(site)+'&cat='+encodeURIComponent(g.key)+(force?'&refresh=1':'');
+    fetch(u,{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){MK_DISC[id]=d;if(d.status==='ok')done++;else fail++}).catch(function(e){MK_DISC[id]={status:'fail',steps:[String(e.message||e).slice(0,50)],specs:{}};fail++;mkApiOK=false}).then(task)
+  }
+  for(var k=0;k<Math.min(2,cids.length);k++)task();
+}
+function mkRenderCompare(){
+  var cids=Object.keys(mkSel).filter(function(k){return mkSel[k]}),box=document.getElementById('mkCmpBox');
+  if(!cids.length){box.innerHTML='<div class="mk-empty">尚未选择厂家</div>';return}
+  var g=mkCat(),rows=cids.map(function(id){var c=companies.filter(function(x){return String(x.id)===String(id)})[0]||{},d=MK_DISC[id]||mkFallback(c,g);return {c:c,d:d}});
+  var keys=[];rows.forEach(function(r){Object.keys(r.d.specs||{}).forEach(function(k){if(keys.indexOf(k)<0)keys.push(k)})});
+  var h='<table class="mk-cmp"><thead><tr><th>对比项</th>'+rows.map(function(r){var d=r.d,badge=d.status==='ok'?'<span class="mk-badge ok">官网已抓取</span>':(d.status==='snapshot'?'<span class="mk-badge snap">离线快照</span>':'<span class="mk-badge fail">'+(d.status==='empty'?'未发现产品':'抓取失败')+'</span>');return '<th>'+mkEsc(r.c.name)+'<br><span style="font-weight:400;color:var(--text-secondary)">'+mkEsc((d.name||'未发现对应产品').slice(0,34))+'</span> '+badge+'</th>'}).join('')+'</tr></thead><tbody>';
+  keys.forEach(function(k){var vals=rows.map(function(r){return String((r.d.specs||{})[k]||'未收录')}),diff=new Set(vals.filter(function(v){return v!=='未收录'})).size>1;h+='<tr><th>'+mkEsc(k)+'</th>'+vals.map(function(v){return '<td class="'+(diff?'diff':'')+'">'+mkEsc(v)+'</td>'}).join('')+'</tr>'});
+  h+='<tr><th>官网原文</th>'+rows.map(function(r){var d=r.d;return '<td>'+(d.url?'<a href="'+mkEsc(d.url)+'" target="_blank" rel="noopener">'+mkEsc((d.srcName||'官网产品页')+' ↗')+'</a>':'<span style="color:var(--text-tertiary)">无可用链接</span>')+'<br><span style="color:var(--text-tertiary);font-size:11px">'+mkEsc(d.fetchedAt||'')+(d.steps&&d.steps.length?' · '+mkEsc(String(d.steps[d.steps.length-1]).slice(0,34)):'')+'</span></td>'}).join('')+'</tr>';
+  h+='</tbody></table>';box.innerHTML=h;
+}
+function mkHeatMatrix(){var rf=document.getElementById('mkHeatRegion').value,map={};MK_IND.forEach(function(i){map[i]={};MK_REG.forEach(function(r){map[i][r]=[]})});companies.forEach(function(c){if(rf&&mkRegion(c.location)!==rf)return;var r=mkRegion(c.location);mkIndustries(c).forEach(function(i){map[i][r].push(c)})});return map}
+function mkRenderHeat(){var map=mkHeatMatrix(),max=1;MK_IND.forEach(function(i){MK_REG.forEach(function(r){max=Math.max(max,map[i][r].length)})});var h='<thead><tr><th class="rowh">行业 \\ 地区</th>'+MK_REG.map(function(r){return '<th>'+r+'</th>'}).join('')+'</tr></thead><tbody>';MK_IND.forEach(function(i){h+='<tr><th class="rowh">'+i+'</th>'+MK_REG.map(function(r){var n=map[i][r].length,a=(0.06+0.46*n/max).toFixed(3),sel=mkCell&&mkCell[0]===i&&mkCell[1]===r?' sel':'';return '<td class="mk-cell'+sel+'" style="background:rgba(37,99,235,'+a+');color:'+(n/max>0.5?'#fff':'var(--text)')+'" onclick="mkShowCell(\''+i+'\',\''+r+'\')" title="'+i+' · '+r+'：'+n+' 家">'+n+'</td>'}).join('')+'</tr>'});h+='</tbody>';document.getElementById('mkHeat').innerHTML=h;
+var counts={};mkLeads.forEach(function(l){counts[l.ind]=(counts[l.ind]||0)+1});var top=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]}).slice(0,6),mx=top.length?counts[top[0]]:1;document.getElementById('mkSide').innerHTML='<h3>客户线索行业分布</h3>'+top.map(function(k){return '<div class="mk-rank"><span class="idx">'+mkEsc(k.slice(0,1))+'</span><span class="nm">'+mkEsc(k)+'</span><span class="ct">'+counts[k]+'</span></div><div class="mk-bar"><i style="width:'+Math.round(counts[k]/mx*100)+'%"></i></div>'}).join('')+'<div class="mk-note">合计 '+mkLeads.length+' 条，点击左侧热力格查看明细。</div>'}
+function mkShowCell(i,r){mkCell=[i,r];mkRenderHeat();var arr=(mkHeatMatrix()[i]||{})[r]||[],box=document.getElementById('mkDetail');if(!arr.length){box.innerHTML='<div class="mk-empty">该组合暂无收录公司</div>';return}var h='<div style="font-size:13px;font-weight:600;margin-bottom:8px">'+mkEsc(i)+' · '+mkEsc(r)+'：'+arr.length+' 家公司</div>';h+=arr.slice(0,30).map(function(c){var ls=getMergedLogs(c.id||c.id).filter(function(l){return /中标|项目|采购/.test(l.desc)}).slice(0,2);return '<div style="border-top:1px dashed var(--border);padding:8px 0"><b>'+mkEsc(c.name)+'</b> <span class="mk-tag">'+mkEsc(c.threat||'')+'威胁</span> <span class="mk-sub" style="display:inline;margin-left:6px">'+mkEsc(c.location)+'</span><div class="mk-sub" style="margin:3px 0 0">'+mkEsc(String(c.products||'').slice(0,110))+'</div>'+ls.map(function(l){return '<div class="mk-sub" style="margin:3px 0 0">· '+mkEsc((l.date?l.date+' ':'')+l.desc.slice(0,120))+(l.url?' <a href="'+mkEsc(l.url)+'" target="_blank" rel="noopener">来源↗</a>':'')+'</div>'}).join('')+'</div>'}).join('');if(arr.length>30)h+='<div class="mk-note">仅显示前 30 家</div>';box.innerHTML=h}
+function mkFilteredLeads(){var k=document.getElementById('mkLeadKey').value.trim().toLowerCase(),i=document.getElementById('mkLeadIndustry').value,r=document.getElementById('mkLeadRegion').value;return mkLeads.filter(function(l){if(i&&l.ind!==i)return false;if(r&&l.region!==r)return false;if(k&&[l.name,l.company,l.desc].join(' ').toLowerCase().indexOf(k)<0)return false;return true})}
+function mkRenderLeads(){var list=mkFilteredLeads();document.getElementById('mkLeadCount').textContent='共 '+list.length+' 条';document.getElementById('mkLeadBody').innerHTML=list.slice(0,250).map(function(l){var cl=l.ind==='石油石化'?'amber':(l.ind==='燃气/市政'?'':'red');return '<tr><td>'+mkEsc(l.name)+'</td><td><span class="mk-tag '+cl+'">'+mkEsc(l.ind)+'</span></td><td>'+mkEsc(l.region)+'</td><td>'+mkEsc(l.company)+'</td><td>'+mkEsc(l.date)+'</td><td>'+mkEsc(l.desc.slice(0,150))+(l.desc.length>150?'…':'')+'</td><td>'+(l.url?'<a href="'+mkEsc(l.url)+'" target="_blank" rel="noopener">来源↗</a>':'')+'</td></tr>'}).join('')||'<tr><td colspan="7"><div class="mk-empty">暂无匹配线索</div></td></tr>'}
+function mkExportLeads(){var rows=[['客户','行业','地区','中标方','时间','原文','来源']].concat(mkFilteredLeads().map(function(l){return[l.name,l.ind,l.region,l.company,l.date,l.desc,l.url]}));var csv='\ufeff'+rows.map(function(r){return r.map(function(v){return '"'+String(v||'').replace(/"/g,'""')+'"'}).join(',')}).join('\r\n');var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='客户线索清单.csv';a.click()}
+if(location.search.indexOf('preview=1')>=0){sessionStorage.setItem('competitorLoggedIn','true');document.getElementById('loginOverlay').classList.add('hidden')}
+if(location.search.indexOf('view=compare')>=0)mkSwitch('compare');
+if(location.search.indexOf('view=map')>=0)mkSwitch('map');
+if(location.search.indexOf('demo=1')>=0){mkSel['3']=true;mkSel['4']=true;mkSel['5']=true;mkRenderCompanies();mkGrab();mkCell=['燃气/市政','华东'];mkShowCell('燃气/市政','华东')}
 </script>
 </body>
 </html>
