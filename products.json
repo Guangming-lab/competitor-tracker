@@ -1,0 +1,803 @@
+{
+  "fetchedAt": "2026-12-10 15:58:11",
+  "count": 62,
+  "records": {
+    "hand_h3": {
+      "status": "ok",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "5 ppm·m",
+        "遥测距离": "实际测试距离200米",
+        "报警方式": "液晶显示报警、声音报警",
+        "防护等级": "IP 66",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "工作温度": "-20℃ ~ 50℃",
+        "续航": ">8小时"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/Remote_Methane_Leak_Detector5.html",
+      "model": "ARD2000"
+    },
+    "hand_h4": {
+      "status": "ok",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "5 ppm·m",
+        "响应时间": "0.1s",
+        "遥测距离": "100m",
+        "防护等级": "IP66",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "工作温度": "-20℃ ~ 50℃",
+        "续航": ">8小时"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/Remote_Methane_Leak_Detector6.html",
+      "model": "ARD2100"
+    },
+    "hand_h5": {
+      "status": "ok",
+      "specs": {
+        "量程": "0 ppm•m ~ 100000 ppm•m",
+        "灵敏度": "2.5ppm•m",
+        "遥测距离": "实际测试距离200米",
+        "报警方式": "液晶显示报警、声音报警",
+        "防护等级": "IP 66",
+        "防爆等级": "Exib ⅡA T4 Gb",
+        "工作温度": "-20℃~ 50℃",
+        "续航": ">12小时"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/Remote_Methane_Leak_Detector.html",
+      "model": "ARD3000"
+    },
+    "hand_h6": {
+      "status": "ok",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "3 ppm·m",
+        "响应时间": "0.05s",
+        "遥测距离": "200米",
+        "防护等级": "IP68",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "工作温度": "-20℃ ~ 50℃",
+        "续航": ">12小时"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/Remote_Methane_Leak_Detector1.html",
+      "model": "ARD4000"
+    },
+    "hand_h7": {
+      "status": "ok",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "5 ppm·m",
+        "响应时间": "0.05s",
+        "遥测距离": "150米",
+        "防护等级": "IP68",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "工作温度": "-20℃ ~ 50℃",
+        "续航": ">12小时"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/Remote_Methane_Leak_Detector3.html",
+      "model": "ARD4100"
+    },
+    "hand_h10": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.ruyangkeji.com/",
+      "model": "M10 便携式激光甲烷乙烷检测仪"
+    },
+    "hand_h8": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/productinfo/3295748.html",
+      "model": "YZ-RX-Pro"
+    },
+    "hand_h9": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkwMzY1NjIyOA==&mid=2247483671&idx=1&sn=6c334e1fdaf9e09a8b3b45e88a614001",
+      "model": "JJ150B / JJY150"
+    },
+    "mini_m2": {
+      "status": "ok",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "5 ppm·m",
+        "响应时间": "0.05s",
+        "遥测距离": "60m",
+        "防护等级": "IP68",
+        "防爆等级": "Exib II A T4 Gb",
+        "工作温度": "-20℃ ~ 50℃",
+        "续航": "6小时"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/Remote_Methane_Leak_Detector4.html",
+      "model": "ARD-MINI"
+    },
+    "mini_m3": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/productinfo/3295748.html",
+      "model": "YZ-RX-Mini"
+    },
+    "mini_m4": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/productinfo/3295748.html",
+      "model": "YZ-RX-Air"
+    },
+    "mini_m5": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/productinfo/3295748.html",
+      "model": "YZ-RX-Ultra"
+    },
+    "pump_p1": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "可调谐激光光谱吸收技术（ TDLAS）",
+        "量程": "甲烷 0～100000ppm，0～100%LEL，0～10%vol",
+        "灵敏度": "1ppm",
+        "响应时间": "≤ 0.1s",
+        "防爆等级": "Ex ib ⅡB T4 Gb",
+        "防护等级": "IP66",
+        "工作温度": "-25℃～+50℃",
+        "供电": "7.2V 6800mA专用锂离子充电电池",
+        "续航": "续航时间：＞ 10小时、待机时间＞24小时",
+        "尺寸": "170×65×130mm",
+        "重量": "1700g",
+        "通信": "蓝牙 5.0"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/productinfo/3295752.html",
+      "model": "YZ-PSX-T12"
+    },
+    "pump_p2": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/cpjs",
+      "model": "YZ-PSX-T1"
+    },
+    "pump_p4": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/products-106-1.html",
+      "model": "AXD1000 泵吸式激光甲乙烷检测仪"
+    },
+    "hand_h1": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "CH₄",
+        "量程": "0-100000ppm.m",
+        "响应时间": "HRLD600:T90＜0.05s",
+        "工作温度": "-30℃~50℃",
+        "供电": "可充电锂电池",
+        "报警方式": "声、光、振三重报警指示",
+        "防爆等级": "本质安全型",
+        "防护等级": "IP66",
+        "遥测距离": "0-150米"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://hanwei.cn/safe_detail_9/HRLD600.html",
+      "model": "HRLD600"
+    },
+    "ethane_e2": {
+      "status": "fail",
+      "error": "fetch failed",
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://www.ailf.com.cn/",
+      "model": "G10E 乙烷辨识仪"
+    },
+    "hand_h2": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "CH₄",
+        "量程": "0-100000ppm.m",
+        "响应时间": "HRLD200:T90＜0.1s",
+        "工作温度": "HRLD200：-30℃~50℃",
+        "供电": "可充锂电池",
+        "报警方式": "声、光、振三重报警指示",
+        "防爆等级": "本质安全型",
+        "防护等级": "IP66",
+        "遥测距离": "0-100米"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/safe_detail_9/486.html",
+      "model": "HRLD300"
+    },
+    "mini_m1": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "CH4",
+        "检测原理": "可调谐半导体激光吸收光谱技术",
+        "灵敏度": "5ppm ∙ m",
+        "量程": "0～99999 ppm·m",
+        "遥测距离": "20米",
+        "响应时间": "T90 < 0.5s",
+        "工作温度": "-20℃～+55℃",
+        "防爆等级": "本质安全型",
+        "防护等级": "IP68",
+        "重量": "＜200g",
+        "供电": "DC3.7V",
+        "续航": "8h(20℃，正常监测状态下)",
+        "传感器寿命": "10年",
+        "通信": "蓝牙"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://hanwei.cn/safe_detail_8/600.html",
+      "model": "HRLD100mini"
+    },
+    "vehicle_v1": {
+      "status": "fail",
+      "error": "fetch failed",
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.ailf.com.cn/index.php?c=show&id=23",
+      "model": "A20 PPB 天然气泄漏监测车"
+    },
+    "vehicle_v3": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "天然气",
+        "检测原理": "中红外激光吸收光谱",
+        "量程": "0-10000 ppm (甲烷) I 10-1000 ppm (乙烷)",
+        "灵敏度": "1 ppb (甲烷) I 10.5 ppb (乙烷)",
+        "工作温度": "-20℃-+60℃"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/PPBjigaojingzhunbianxieshitianranqixunjianxitong.html",
+      "model": "AFD3100 PPB 级便携式天然气巡检系统"
+    },
+    "ethane_e3": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）、乙烷（ C 2 H 6 ）",
+        "量程": "甲烷 0～100000ppm、乙烷0～30000ppm",
+        "响应时间": "≤ 10s",
+        "分辨率": "1ppm",
+        "工作温度": "0～60℃",
+        "供电": "5VDC",
+        "尺寸": "170×105×55mm",
+        "重量": "1000g"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://dlyizhuo.com/productinfo/3294810.html",
+      "model": "YZ-MP-M1/M12 微量激光甲乙烷分析模块"
+    },
+    "vehicle_v5": {
+      "status": "fail",
+      "error": "fetch failed",
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://www.ailf.com.cn/",
+      "model": "G20V PPB 检测仪"
+    },
+    "vehicle_v2": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（CH₄）、乙烷（C₂H₆）",
+        "检测原理": "泵吸式内置激光检测",
+        "分辨率": "1 ppm（可升级至PPB级）",
+        "报警方式": "中文语音播报"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://ruyangkeji.com/xinwendongtai/xingyexinwen/360.html",
+      "model": "S800 激光甲烷乙烷泄漏检测车"
+    },
+    "ev_x1": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "天然气",
+        "检测原理": "中红外激光吸收光谱",
+        "量程": "0-10000 ppm (甲烷) I 0-1000 ppm(乙烷)",
+        "灵敏度": "1 ppb (甲烷) I 0.5 ppb (乙烷)",
+        "工作温度": "-20℃~+60℃"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/PPBjigaojingzhundiandongchetianranqixielouxunjianxitong.html",
+      "model": "AFD3200 PPB 级电动车巡检系统"
+    },
+    "vehicle_v6": {
+      "status": "fail",
+      "error": "fetch failed",
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://www.ailf.com.cn/",
+      "model": "C10 手持全量程检测仪"
+    },
+    "ev_x3": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.ruyangkeji.com/",
+      "model": "C200mini 电动巡检车"
+    },
+    "ev_x2": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.ruyangkeji.com/",
+      "model": "KS100 系列电动车巡检"
+    },
+    "ev_x4": {
+      "status": "fail",
+      "error": "fetch failed",
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://www.ailf.com.cn/",
+      "model": "A10 激光巡检车"
+    },
+    "pump_p3": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "CH₄",
+        "量程": "0-100000ppm.m",
+        "响应时间": "HRLD600:T90＜0.05s",
+        "工作温度": "-30℃~50℃",
+        "供电": "可充电锂电池",
+        "报警方式": "声、光、振三重报警指示",
+        "防爆等级": "本质安全型",
+        "防护等级": "IP66",
+        "遥测距离": "0-150米"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/safe_detail_9/HRLD600.html",
+      "model": "PLD6 泵吸式全量程激光便携仪"
+    },
+    "uav_u1": {
+      "status": "fail",
+      "error": "fetch failed",
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://www.ailf.com.cn/",
+      "model": "U10 巡检无人机"
+    },
+    "uav_u3": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.ruyangkeji.com/",
+      "model": "无人机载激光遥测仪"
+    },
+    "uav_u2": {
+      "status": "fail",
+      "error": "fetch failed",
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://www.ailf.com.cn/",
+      "model": "U20 巡检无人机"
+    },
+    "ptz_t2": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm . m",
+        "遥测距离": "≤150m",
+        "精度": "±1%FS",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤0.05s",
+        "传感器寿命": "≥10年",
+        "供电": "220VAC（推荐）或24VDC",
+        "尺寸": "长 517×宽302×高397mm",
+        "安装方式": "直立安装",
+        "重量": "约 35kg",
+        "防爆等级": "Exd ⅡC T6 Gb/DIP A20 TA,T6",
+        "防护等级": "IP68",
+        "工作温度": "-40℃～60℃",
+        "分辨率": "50HZ:25fps(1920X1080) 60HZ:30fps(1920X1080)"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/productinfo/3295743.html",
+      "model": "YZ-PTX-Opti 云台式激光甲烷探测器"
+    },
+    "ptz_t3": {
+      "status": "ok",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "2.5 ppm·m",
+        "响应时间": "0.05s",
+        "遥测距离": "200m",
+        "防护等级": "IP68",
+        "防爆等级": "Exib II A T6 Gb",
+        "工作温度": "-40℃ ~ 60℃",
+        "供电": "220VAC"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/PTZ_Laser_Methane_Monitoring_System.html",
+      "model": "AFD1000 云台固定式激光甲烷遥测系统"
+    },
+    "ethane_e1": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "全部"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器",
+      "model": "EGC200 乙烷辨识仪"
+    },
+    "ptz_t4": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "TDLAS",
+        "检测气体": "甲烷",
+        "灵敏度": "5ppm·m",
+        "响应时间": "0.05S",
+        "防护等级": "Ip66",
+        "遥测距离": "0-150m",
+        "工作温度": "-40℃~70℃",
+        "报警方式": "声音+显示"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/chezai.html",
+      "model": "车载激光巡检云台"
+    },
+    "fixed_f1": {
+      "status": "ok",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "2.5 ppm·m",
+        "响应时间": "0.05s",
+        "遥测距离": "200m",
+        "防护等级": "IP68",
+        "防爆等级": "Ex ib IIC T4 Gb(主机)",
+        "工作温度": "-40℃~+70℃",
+        "供电": "DC12V"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.qdallred.com/PTZ_Laser_Methane_Monitoring_System2.html",
+      "model": "AFD2000 固定式激光甲烷监测仪"
+    },
+    "vehicle_v4": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷、乙烷",
+        "精度": "甲烷＜10ppb 乙烷＜70ppb",
+        "量程": "甲烷0.1~100%LEL，乙烷0.1~20000ppm",
+        "供电": "DC12V,汽车电瓶供电",
+        "报警方式": "语音报警",
+        "通信": "WiFi、4G/5G路由器"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/safe_detail_9/VMLD700-2-Pro.html",
+      "model": "VMLD700ⅡPro 车载激光气体遥测仪"
+    },
+    "uav_u4": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "全部"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器",
+      "model": "无人机激光遥测仪"
+    },
+    "fixed_f4": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.chsdl.com/",
+      "model": "MODEL 4030Ex 工业 TDLAS 分析仪"
+    },
+    "ptz_t1": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷",
+        "量程": "0～50000PPM·M",
+        "报警设定值": "1000PPM·M（出厂默认设置）",
+        "检测原理": "可调谐半导体激光光谱吸收技术",
+        "响应时间": "T90≤0.05s",
+        "遥测距离": "100m",
+        "摄像机": "400 万"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://hanwei.cn/safe_detail_3/706.html",
+      "model": "FRLD200 云台扫描式激光甲烷探测器"
+    },
+    "home_g1": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "可调谐半导体激光吸收光谱技术(TDLAS)",
+        "量程": "0~100%LEL",
+        "报警设定值": "10%LEL(5~25%LEL可调)",
+        "响应时间": "15s~60s（低限报警设定值2倍浓度下）",
+        "报警方式": "声光报警/手机APP推送",
+        "尺寸": "112*112*34(mm)",
+        "通信": "NB-loT"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.gassensor.com.cn/homealarm/info_itemid_2007.html",
+      "model": "JT-AM5301-JG"
+    },
+    "fixed_f6": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.yiyuntian.com/",
+      "model": "MIC-600 固定式气体探测器"
+    },
+    "fixed_f2": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "全部"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器",
+      "model": "XT-OPGD1000II 开路探测器"
+    },
+    "fixed_f3": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "全部"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器",
+      "model": "LiGAS600 激光气体分析仪"
+    },
+    "home_g2": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷(CH₄)、一氧化碳(CO)",
+        "供电": "AC220V/50Hz(电源适配器)",
+        "预热时间": "约30秒",
+        "报警设定值": "甲烷：8%LEL一氧化碳：150×10⁻⁶体积分数",
+        "量程": "甲烷：0～100%LEL一氧化碳：0～999×10⁻⁶体积分数",
+        "精度": "甲烷：±3%LEL一氧化碳：±50×10⁻⁶体积分数",
+        "报警方式": "声光报警",
+        "工作温度": "-10℃ ~ +55℃",
+        "传感器寿命": "10年",
+        "安装方式": "壁挂",
+        "尺寸": "133.8×90.2×38.25mm",
+        "执行标准": "GB 15322.2-2019"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.heiman.com.cn/product?id=168&type=detail",
+      "model": "JTM-732G（带屏）"
+    },
+    "home_g4": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.heiman.com.cn/blog/?type=detail&id=51",
+      "model": "JT-732 激光款"
+    },
+    "home_g6": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.cce-china.com/products/68.html",
+      "model": "JT-HD3050"
+    },
+    "home_g5": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.cce-china.com/products/25.html",
+      "model": "JT-HD3030/LJ"
+    },
+    "home_g3": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷(CH₄)、一氧化碳(CO)",
+        "供电": "AC220V/50Hz(电源适配器)",
+        "预热时间": "约30秒",
+        "报警设定值": "甲烷：8%LEL一氧化碳：150×10⁻⁶体积分数",
+        "量程": "甲烷：0～100%LEL一氧化碳：0～999×10⁻⁶体积分数",
+        "精度": "甲烷：±3%LEL一氧化碳：±50×10⁻⁶体积分数",
+        "报警方式": "声光报警",
+        "工作温度": "-10℃ ~ +55℃",
+        "传感器寿命": "10年",
+        "安装方式": "壁挂",
+        "尺寸": "133.8×90.2×38.25mm",
+        "执行标准": "GB 15322.2-2019"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.heiman.com.cn/product?id=168&type=detail",
+      "model": "JTM-732S（不带屏）"
+    },
+    "module_s3": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷(CH4)",
+        "检测原理": "可调谐半导体激光吸收光谱技术(TDLAS)",
+        "量程": "0~100%LEL",
+        "分辨率": "0.1% LEL",
+        "供电": "24VDC±25%",
+        "工作温度": "-40℃~70℃",
+        "尺寸": "≤250*120*120(mm)",
+        "防护等级": "IP66、IP67",
+        "防爆等级": "Ex d IIC T6 Gb"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.gassensor.com.cn/MethaneSensor/info_itemid_2595.html",
+      "model": "GT-2501-05H 船用激光甲烷传感器"
+    },
+    "module_s2": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "可调谐半导体激光吸收光谱技术(TDLAS)",
+        "量程": "0~1000ppm",
+        "分辨率": "0.1ppm",
+        "预热时间": "＜10s",
+        "工作温度": "-20℃~60℃",
+        "供电": "3.2V ~ 5.5V",
+        "尺寸": "L278*W97*H84(mm)"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.gassensor.com.cn/MethaneSensor/info_itemid_1303.html",
+      "model": "Gasboard-2502 激光甲烷传感器"
+    },
+    "module_s4": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://gassensor.com.cn/MethaneSensor/list.html",
+      "model": "Gasboard-2501-05F 低功耗传感器"
+    },
+    "module_s5": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "检测原理": "可调谐激光光谱吸收技术（ TDLAS）",
+        "精度": "±3%LEL",
+        "响应时间": "≤ 5s",
+        "防爆等级": "Ex ia ⅡC T6 Gb",
+        "防护等级": "IP68",
+        "供电": "3.3～5VDC",
+        "工作温度": "-40～70℃",
+        "尺寸": "&Phi;44mm×92mm",
+        "重量": "150g"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://dlyizhuo.com/productinfo/3295751.html",
+      "model": "YZ-MF-100L 点式激光甲烷探头"
+    },
+    "module_s6": {
+      "status": "ok",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "量程": "50～100000ppm.m",
+        "精度": "0～1000ppm±200 1000～100000ppm±10%",
+        "响应时间": "50ms",
+        "分辨率": "1ppm.m",
+        "通信": "TTL主发（遥测仪）、RTU（云台）",
+        "供电": "5V",
+        "尺寸": "115.2mm×60mm×76.5mm",
+        "重量": "235g"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://dlyizhuo.com/productinfo/3295750.html",
+      "model": "YZ-MR-Mini / MR-Pro 遥测模块"
+    },
+    "module_s7": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "http://dlyizhuo.com/productinfo/318270.html",
+      "model": "YZ-MR-Air 遥测模块"
+    },
+    "fiber_r2": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm . m",
+        "遥测距离": "≤150m",
+        "精度": "±1%FS",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤0.05s",
+        "传感器寿命": "≥10年",
+        "供电": "220VAC（推荐）或24VDC",
+        "尺寸": "长 517×宽302×高397mm",
+        "安装方式": "直立安装",
+        "重量": "约 35kg",
+        "防爆等级": "Exd ⅡC T6 Gb/DIP A20 TA,T6",
+        "防护等级": "IP68",
+        "工作温度": "-40℃～60℃",
+        "分辨率": "50HZ:25fps(1920X1080) 60HZ:30fps(1920X1080)"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://dlyizhuo.com/productinfo/3295743.html",
+      "model": "YZ-TRX-Extra 开路式激光甲烷探测器"
+    },
+    "module_s8": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.singoan.com/",
+      "model": "激光气体传感器模组"
+    },
+    "module_s1": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.gassensor.com.cn/MethaneSensor/info_itemid_1302.html",
+      "model": "Gasboard-2501 激光甲烷传感器"
+    },
+    "fiber_r1": {
+      "status": "ok",
+      "specs": {
+        "检测原理": "全部"
+      },
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.hanwei.cn/center_12/1341349281704271872-0-12.html?catename=光学原理探测器",
+      "model": "多通道光纤激光气体检测仪"
+    },
+    "fixed_f5": {
+      "status": "empty",
+      "specs": {},
+      "fetchedAt": "2026-12-10 15:58:11",
+      "url": "https://www.fpi-inc.com/",
+      "model": "RLGD-100 / LGRS-100 激光甲烷检测仪"
+    }
+  }
+}
