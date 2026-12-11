@@ -1,0 +1,6582 @@
+{
+  "fetchedAt": "2026/12/10 17:35:15",
+  "count": 500,
+  "records": {
+    "1|pump": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|mini": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|hand": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|ethane": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|uav": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|vehicle": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|ev": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|ptz": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|fixed": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|home": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|module": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "1|fiber": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:32",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "http://www.ailf.com.cn/"
+    },
+    "2|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "产品页不可达：http://www.hanhaigroup.cn/list-120-1.html",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "2|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "试抓 list-120-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "2|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "产品页不可达：http://www.hanhaigroup.cn/list-120-1.html",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "2|ev": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "2|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "产品页不可达：http://www.hanhaigroup.cn/list-120-1.html",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "2|uav": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "2|vehicle": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "2|ptz": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:24:34",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.hanhaigroup.cn/list-119-1.html"
+    },
+    "7|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "7|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:06",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.daliansnail.tech/"
+    },
+    "4|hand": {
+      "status": "ok",
+      "name": "激光甲烷遥测仪 型号: ARD2000",
+      "url": "https://www.qdallred.com/Remote_Methane_Leak_Detector5.html",
+      "specs": {
+        "量程": "0ppm·m ~100000 ppm·m",
+        "灵敏度": "5 ppm·m",
+        "遥测距离": "实际测试距离200米",
+        "报警方式": "液晶显示报警、声音报警",
+        "防护等级": "IP 66",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "工作温度": "-20℃ ~ 50℃",
+        "续航": ">8小时"
+      },
+      "fetchedAt": "2026/12/10 17:26:07",
+      "steps": [
+        "试抓 Remote_Methane_Leak_Detector5.html → 8 项",
+        "抓取成功：激光甲烷遥测仪 型号: ARD2000（8 项参数）"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:08",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:08",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:08",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|vehicle": {
+      "status": "ok",
+      "name": "PPB级高精准燃气泄漏检测车 型号: AFD3000",
+      "url": "https://www.qdallred.com/PPB.html",
+      "specs": {
+        "检测气体": "甲烷丨乙烷",
+        "检测原理": "中红外激光吸收光谱",
+        "量程": "0-10000ppm (甲烷) 丨 0-1000ppm(乙烷)",
+        "灵敏度": "1ppb (甲烷) 丨 0. 5ppb (乙烷)",
+        "工作温度": "-20~60℃",
+        "响应时间": "1s"
+      },
+      "fetchedAt": "2026/12/10 17:26:08",
+      "steps": [
+        "试抓 PPB.html → 6 项",
+        "抓取成功：PPB级高精准燃气泄漏检测车 型号: AFD3000（6 项参数）"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:10",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:10",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:10",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:10",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:11",
+      "steps": [
+        "试抓 products-191-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:11",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "4|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:12",
+      "steps": [
+        "试抓 products-201-1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.qdallred.com/"
+    },
+    "5|hand": {
+      "status": "ok",
+      "name": "激光甲烷遥测仪YZ-RX-Air 航空铝坚固外壳 极简操作界",
+      "url": "https://www.dlyizhuo.com/productinfo/3304244.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～80m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP68",
+        "供电": "3.6VDC不可拆卸锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm× &empty; 55mm",
+        "重量": "约 380g"
+      },
+      "fetchedAt": "2026/12/10 17:26:14",
+      "steps": [
+        "试抓 3304244.html → 14 项",
+        "抓取成功：激光甲烷遥测仪YZ-RX-Air 航空铝坚固外壳 极简操作界（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|mini": {
+      "status": "ok",
+      "name": "激光甲烷遥测仪YZ-RX-Air 航空铝坚固外壳 极简操作界",
+      "url": "https://www.dlyizhuo.com/productinfo/3304244.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～80m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP68",
+        "供电": "3.6VDC不可拆卸锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm× &empty; 55mm",
+        "重量": "约 380g"
+      },
+      "fetchedAt": "2026/12/10 17:26:15",
+      "steps": [
+        "试抓 3304244.html → 14 项",
+        "抓取成功：激光甲烷遥测仪YZ-RX-Air 航空铝坚固外壳 极简操作界（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|pump": {
+      "status": "ok",
+      "name": "泵吸式激光气体检测仪YZ-PSX-T1 定量、定性精确检测 ",
+      "url": "https://www.dlyizhuo.com/productinfo/3295753.html",
+      "specs": {
+        "检测原理": "可调谐激光光谱吸收技术（ TDLAS）",
+        "量程": "全量程 0～100000ppm，0～100%LEL，0～100%vol",
+        "灵敏度": "1ppm",
+        "响应时间": "≤ 0.1s",
+        "防爆等级": "Ex ib ⅡB T4 Gb",
+        "防护等级": "IP66",
+        "工作温度": "-25℃～+50℃",
+        "供电": "专用锂电子充电电池",
+        "续航": "＞ 10小时",
+        "尺寸": "230×108×97mm",
+        "重量": "1600g",
+        "通信": "蓝牙 5.0"
+      },
+      "fetchedAt": "2026/12/10 17:26:15",
+      "steps": [
+        "试抓 3295753.html → 12 项",
+        "抓取成功：泵吸式激光气体检测仪YZ-PSX-T1 定量、定性精确检测 （12 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|ethane": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:16",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|vehicle": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:18",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|ev": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:19",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|uav": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:19",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|ptz": {
+      "status": "ok",
+      "name": "云台式激光甲烷探测器YZ-PTX-Opti 水平360°竖直",
+      "url": "https://www.dlyizhuo.com/productinfo/3295743.html",
+      "specs": {
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm . m",
+        "遥测距离": "≤150m",
+        "精度": "±1%FS",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤0.05s",
+        "传感器寿命": "≥10年",
+        "供电": "220VAC（推荐）或24VDC",
+        "尺寸": "长 517×宽302×高397mm",
+        "安装方式": "直立安装",
+        "重量": "约 35kg",
+        "防爆等级": "Exd ⅡC T6 Gb/DIP A20 TA,T6",
+        "防护等级": "IP68",
+        "工作温度": "-40℃～60℃",
+        "分辨率": "50HZ:25fps(1920X1080) 60HZ:30fps(1920X1080)"
+      },
+      "fetchedAt": "2026/12/10 17:26:20",
+      "steps": [
+        "试抓 3295743.html → 15 项",
+        "抓取成功：云台式激光甲烷探测器YZ-PTX-Opti 水平360°竖直（15 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|fixed": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:21",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "17|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:22",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "5|home": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:23",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "5|module": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:23",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "17|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:23",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "5|fiber": {
+      "status": "ok",
+      "name": "3295748.html",
+      "url": "https://www.dlyizhuo.com/productinfo/3295748.html",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）",
+        "遥测距离": "0～150m",
+        "灵敏度": "5ppm.m",
+        "响应时间": "≤ 0.05s",
+        "防爆等级": "Ex ib ⅡC T4 Gb",
+        "传感器寿命": "≥ 10年",
+        "检测原理": "可调谐二极管激光吸收光谱技术（ TDLAS）",
+        "量程": "0～100000ppm.m、0～10%vol.m、0～100LEL.m",
+        "通信": "内置蓝牙模块",
+        "防护等级": "IP66",
+        "供电": "3.6VDC可更换锂电子电池",
+        "工作温度": "-20℃～+50℃",
+        "尺寸": "196mm×70mm×254mm",
+        "重量": "约 920g（含电池、瞄准镜）"
+      },
+      "fetchedAt": "2026/12/10 17:26:23",
+      "steps": [
+        "试抓 3295748.html → 14 项",
+        "抓取成功：3295748.html（14 项参数）"
+      ],
+      "site": "https://www.dlyizhuo.com/"
+    },
+    "17|mini": {
+      "status": "ok",
+      "name": "小型激光气体遥测仪PGLD200 小型激光气体遥测仪由光机模",
+      "url": "http://www.zkhuayee.cn/contents/14/31.html",
+      "specs": {
+        "检测气体": "甲烷CH4",
+        "量程": "（ 0～50000 ）ppm•m",
+        "遥测距离": "（ 1 ~100 ） m",
+        "响应时间": "0.1s",
+        "续航": "8h",
+        "供电": "锂电池",
+        "工作温度": "（-20~+50）℃"
+      },
+      "fetchedAt": "2026/12/10 17:26:23",
+      "steps": [
+        "试抓 31.html → 7 项",
+        "抓取成功：小型激光气体遥测仪PGLD200 小型激光气体遥测仪由光机模（7 项参数）"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:23",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:23",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:24",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:24",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:24",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:24",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|fiber": {
+      "status": "ok",
+      "name": "多通道光纤气体检测仪DGLD200F 检测仪采用独特的光学精",
+      "url": "http://www.zkhuayee.cn/contents/15/33.html",
+      "specs": {
+        "检测原理": "可调谐激光光谱分析技术",
+        "检测气体": "甲烷",
+        "量程": "(500～400000)ppm",
+        "响应时间": "0.1s",
+        "防护等级": "IP65",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "安装方式": "地埋式安装",
+        "工作温度": "-40℃ ～＋70℃"
+      },
+      "fetchedAt": "2026/12/10 17:26:25",
+      "steps": [
+        "试抓 33.html → 8 项",
+        "抓取成功：多通道光纤气体检测仪DGLD200F 检测仪采用独特的光学精（8 项参数）"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:25",
+      "steps": [
+        "试抓 sitemap.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "17|ptz": {
+      "status": "ok",
+      "name": "扫描式激光气体遥测仪SGLD100 本产品为新一代的防爆型天",
+      "url": "http://www.zkhuayee.cn/contents/15/36.html",
+      "specs": {
+        "检测气体": "甲烷（ CH4）",
+        "检测原理": "可调谐激光光谱分析技术 TDLAS",
+        "量程": "（ 0～50000）ppm·m",
+        "遥测距离": "≥ 20 0m",
+        "分辨率": "1ppm·m",
+        "响应时间": "≤0.01s",
+        "防爆等级": "Ex d b IIC T6 Gb/Ex t b IIIC T8 0℃ Db",
+        "传感器寿命": "核心激光器使用寿命 大于 15年",
+        "供电": "AC220V±10%",
+        "工作温度": "最低工作温度不高于 0 ℃，最高工作温度不低于 60 ℃",
+        "尺寸": "300 mm×2 00 mm× 150 mm ，误差 ± 20mm",
+        "防护等级": "IP66"
+      },
+      "fetchedAt": "2026/12/10 17:26:26",
+      "steps": [
+        "试抓 36.html → 12 项",
+        "抓取成功：扫描式激光气体遥测仪SGLD100 本产品为新一代的防爆型天（12 项参数）"
+      ],
+      "site": "http://www.zkhuayee.cn/"
+    },
+    "18|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:30",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:30",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "产品页不可达：http://www.asth-smart.com/product/zhrqxgsbf78/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|uav": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "产品页不可达：http://www.asth-smart.com/product/zhrqxgsbf78/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|ptz": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|fixed": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|home": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|module": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|fiber": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:32",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:33",
+      "steps": [
+        "产品页不可达：http://www.asth-smart.com/product/zhrqxgsbf78/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "18|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:33",
+      "steps": [
+        "产品页不可达：http://www.asth-smart.com/product/zhrqxgsbf78/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asth-smart.com/"
+    },
+    "9|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:36",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:36",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:36",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:37",
+      "steps": [
+        "试抓 211.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:39",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:39",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:39",
+      "steps": [
+        "试抓 211.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:40",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:43",
+      "steps": [
+        "试抓 211.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:43",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "9|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:43",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "14|hand": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:43",
+      "steps": [
+        "官网不可达：HTTP 500"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|pump": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:43",
+      "steps": [
+        "官网不可达：HTTP 500"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "9|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:44",
+      "steps": [
+        "试抓 209.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.yflzncg.com/"
+    },
+    "14|mini": {
+      "status": "ok",
+      "name": "消防设备电源状态监控器BA-DH-KA100 了解详情 +",
+      "url": "http://www.sdbenan.com/product/product_show/647.html",
+      "specs": {
+        "安装方式": "壁挂式",
+        "防护等级": "IP30"
+      },
+      "fetchedAt": "2026/12/10 17:26:49",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "抓取成功：消防设备电源状态监控器BA-DH-KA100 了解详情 +（2 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:26:50",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|vehicle": {
+      "status": "ok",
+      "name": "消防设备电源状态监控器BA-DH-KA100 了解详情 +",
+      "url": "http://www.sdbenan.com/product/product_show/647.html",
+      "specs": {
+        "安装方式": "壁挂式",
+        "防护等级": "IP30"
+      },
+      "fetchedAt": "2026/12/10 17:26:50",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "抓取成功：消防设备电源状态监控器BA-DH-KA100 了解详情 +（2 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|ev": {
+      "status": "ok",
+      "name": "消防设备电源状态监控器BA-DH-KA100 了解详情 +",
+      "url": "http://www.sdbenan.com/product/product_show/647.html",
+      "specs": {
+        "安装方式": "壁挂式",
+        "防护等级": "IP30"
+      },
+      "fetchedAt": "2026/12/10 17:26:51",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "抓取成功：消防设备电源状态监控器BA-DH-KA100 了解详情 +（2 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|ptz": {
+      "status": "ok",
+      "name": "SST-FD600型扫描式激光气体遥测仪SST-FD600 ",
+      "url": "http://www.sdbenan.com/product/product_show/245.html",
+      "specs": {
+        "检测原理": "可调谐激光吸收光谱",
+        "检测气体": "甲烷",
+        "遥测距离": "0~150m",
+        "量程": "0～50000 ppm·m",
+        "响应时间": "＜ 0.1s",
+        "通信": "RS-485",
+        "尺寸": "516.4mm×301.5mm×396.7mm",
+        "执行标准": "Q/BADZ005-2020"
+      },
+      "fetchedAt": "2026/12/10 17:26:53",
+      "steps": [
+        "试抓 245.html → 8 项",
+        "抓取成功：SST-FD600型扫描式激光气体遥测仪SST-FD600 （8 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|home": {
+      "status": "ok",
+      "name": "JT-SSJ12Z13型家用可燃气体探测器JT-SSJ12Z",
+      "url": "http://www.sdbenan.com/product/product_show/552.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "尺寸": "95mm×95mm×38mm",
+        "安装方式": "壁挂式、吸顶式",
+        "执行标准": "GB 15322.2-2019",
+        "报警设定值": "10%LEL",
+        "报警方式": "声光报警",
+        "工作温度": "-10°C~55°C"
+      },
+      "fetchedAt": "2026/12/10 17:26:54",
+      "steps": [
+        "试抓 552.html → 7 项",
+        "抓取成功：JT-SSJ12Z13型家用可燃气体探测器JT-SSJ12Z（7 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|uav": {
+      "status": "ok",
+      "name": "消防设备电源状态监控器BA-DH-KA100 了解详情 +",
+      "url": "http://www.sdbenan.com/product/product_show/647.html",
+      "specs": {
+        "安装方式": "壁挂式",
+        "防护等级": "IP30"
+      },
+      "fetchedAt": "2026/12/10 17:26:56",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "抓取成功：消防设备电源状态监控器BA-DH-KA100 了解详情 +（2 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|fixed": {
+      "status": "ok",
+      "name": "消防设备电源状态监控器BA-DH-KA100 了解详情 +",
+      "url": "http://www.sdbenan.com/product/product_show/647.html",
+      "specs": {
+        "安装方式": "壁挂式",
+        "防护等级": "IP30"
+      },
+      "fetchedAt": "2026/12/10 17:26:57",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "抓取成功：消防设备电源状态监控器BA-DH-KA100 了解详情 +（2 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|module": {
+      "status": "ok",
+      "name": "消防设备电源状态监控器BA-DH-KA100 了解详情 +",
+      "url": "http://www.sdbenan.com/product/product_show/647.html",
+      "specs": {
+        "安装方式": "壁挂式",
+        "防护等级": "IP30"
+      },
+      "fetchedAt": "2026/12/10 17:26:59",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "抓取成功：消防设备电源状态监控器BA-DH-KA100 了解详情 +（2 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "14|fiber": {
+      "status": "ok",
+      "name": "消防设备电源状态监控器BA-DH-KA100 了解详情 +",
+      "url": "http://www.sdbenan.com/product/product_show/647.html",
+      "specs": {
+        "安装方式": "壁挂式",
+        "防护等级": "IP30"
+      },
+      "fetchedAt": "2026/12/10 17:27:00",
+      "steps": [
+        "试抓 542.html → 0 项",
+        "抓取成功：消防设备电源状态监控器BA-DH-KA100 了解详情 +（2 项参数）"
+      ],
+      "site": "http://www.sdbenan.com/"
+    },
+    "15|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:05",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:05",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:05",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:06",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:11",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:11",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:11",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:12",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:17",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:17",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:17",
+      "steps": [
+        "试抓 2437599.html?templateId=1133605 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "15|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:18",
+      "steps": [
+        "试抓 166790.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.kyd.tech/"
+    },
+    "23|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:19",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:19",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:20",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:21",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:21",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:21",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:22",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:23",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:23",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:23",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:24",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "23|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:25",
+      "steps": [
+        "试抓 products.asp?id=9 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.lbhopes.com/products.asp"
+    },
+    "16|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:30",
+      "steps": [
+        "试抓 details_46356.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:30",
+      "steps": [
+        "试抓 details_46356.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:31",
+      "steps": [
+        "试抓 details_43354.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:32",
+      "steps": [
+        "试抓 product_6673.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:36",
+      "steps": [
+        "试抓 product_5193.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:36",
+      "steps": [
+        "试抓 details_46356.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:37",
+      "steps": [
+        "试抓 details_43354.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:38",
+      "steps": [
+        "试抓 detail_39142.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:43",
+      "steps": [
+        "试抓 details_46356.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:43",
+      "steps": [
+        "试抓 product_5536.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:43",
+      "steps": [
+        "试抓 product_6673.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "16|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:44",
+      "steps": [
+        "试抓 details_43354.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.ahcfgs.com/"
+    },
+    "22|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:47",
+      "steps": [
+        "产品页不可达：http://www.shanxidatang.cn/sitemap.xml",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:51",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:52",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:57",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:27:58",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:00",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:01",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:01",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "22|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:01",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "29|hand": {
+      "status": "ok",
+      "name": "无人机载激光甲烷遥测仪",
+      "url": "http://www.zglyaf.com/gxjqdwglxt/84.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "量程": "0~50000ppm*m",
+        "遥测距离": "0~150m/200m"
+      },
+      "fetchedAt": "2026/12/10 17:28:02",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "抓取成功：无人机载激光甲烷遥测仪（3 项参数）"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:03",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:03",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:03",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|vehicle": {
+      "status": "ok",
+      "name": "车载激光甲烷遥测仪",
+      "url": "http://www.zglyaf.com/gxjqdwglxt/83.html",
+      "specs": {
+        "检测气体": "甲烷、乙烷",
+        "量程": "甲烷 0~10000ppm 检出限＜1ppb"
+      },
+      "fetchedAt": "2026/12/10 17:28:03",
+      "steps": [
+        "试抓 83.html → 2 项",
+        "抓取成功：车载激光甲烷遥测仪（2 项参数）"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:03",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|uav": {
+      "status": "ok",
+      "name": "无人机载激光甲烷遥测仪",
+      "url": "http://www.zglyaf.com/gxjqdwglxt/84.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "量程": "0~50000ppm*m",
+        "遥测距离": "0~150m/200m"
+      },
+      "fetchedAt": "2026/12/10 17:28:04",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "抓取成功：无人机载激光甲烷遥测仪（3 项参数）"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:04",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:04",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|home": {
+      "status": "ok",
+      "name": "JT-3家用独立式可燃气体探测器",
+      "url": "http://www.zglyaf.com/jyqtbjq/21.html",
+      "specs": {
+        "检测气体": "天然气、一氧化碳",
+        "检测原理": "平面半导体式",
+        "报警方式": "声、光报警",
+        "预热时间": "180s",
+        "供电": "AC 220V±15%，50Hz±10%",
+        "传感器寿命": "5年（正常使用环境条件下）",
+        "报警设定值": "天然气：7%LEL±3%LEL"
+      },
+      "fetchedAt": "2026/12/10 17:28:05",
+      "steps": [
+        "试抓 21.html → 7 项",
+        "抓取成功：JT-3家用独立式可燃气体探测器（7 项参数）"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:05",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "29|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:05",
+      "steps": [
+        "产品页不可达：http://www.zglyaf.com/product/",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zglyaf.com/"
+    },
+    "22|home": {
+      "status": "ok",
+      "name": "家用可燃气体探测器（半导体传感器/催化燃烧传感器）",
+      "url": "http://www.shanxidatang.cn/p5/2344608.html",
+      "specs": {
+        "报警设定值": "10%LEL",
+        "响应时间": "≤ 30s",
+        "传感器寿命": "5 年",
+        "量程": "0 ~ 20%LEL",
+        "报警方式": "声光报警",
+        "执行标准": "GB15322.2 - 2019",
+        "通信": "4G Cat.1 （选配）"
+      },
+      "fetchedAt": "2026/12/10 17:28:06",
+      "steps": [
+        "试抓 2344608.html → 7 项",
+        "抓取成功：家用可燃气体探测器（半导体传感器/催化燃烧传感器）（7 项参数）"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "32|hand": {
+      "status": "ok",
+      "name": "埋地式ALV101-MD",
+      "url": "https://www.e-alert.cn/ProductDetail/10934935.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "检测原理": "激光"
+      },
+      "fetchedAt": "2026/12/10 17:28:08",
+      "steps": [
+        "试抓 10932966.html → 2 项",
+        "抓取成功：埋地式ALV101-MD（2 项参数）"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "22|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:08",
+      "steps": [
+        "产品页不可达：http://www.shanxidatang.cn/sitemap.xml",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "32|mini": {
+      "status": "ok",
+      "name": "埋地式ALV101-MD",
+      "url": "https://www.e-alert.cn/ProductDetail/10934935.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "检测原理": "激光"
+      },
+      "fetchedAt": "2026/12/10 17:28:09",
+      "steps": [
+        "产品页不可达：https://www.e-alert.cn/ProductDetail/10932966.html",
+        "抓取成功：埋地式ALV101-MD（2 项参数）"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|vehicle": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:09",
+      "steps": [
+        "官网不可达：HTTP 429"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:10",
+      "steps": [
+        "产品页不可达：https://www.e-alert.cn/ProductDetail/10932966.html",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|uav": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "官网不可达：HTTP 429"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|ptz": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "官网不可达：HTTP 429"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "产品页不可达：https://www.e-alert.cn/ProductDetail/10932966.html",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|home": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "官网不可达：HTTP 429"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|fixed": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "官网不可达：HTTP 429"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|module": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "官网不可达：HTTP 429"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|ev": {
+      "status": "ok",
+      "name": "阀井ALV101",
+      "url": "https://www.e-alert.cn/ProductDetail/10932966.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "检测原理": "激光"
+      },
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "试抓 10932966.html → 2 项",
+        "抓取成功：阀井ALV101（2 项参数）"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "32|fiber": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:11",
+      "steps": [
+        "官网不可达：HTTP 429"
+      ],
+      "site": "https://www.e-alert.cn"
+    },
+    "28|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:13",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:13",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:13",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "22|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:13",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.shanxidatang.cn/"
+    },
+    "28|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:14",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:14",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:14",
+      "steps": [
+        "试抓 sitemap.xml → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:14",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:15",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:15",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:15",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "28|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:15",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "43|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:15",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:15",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "28|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.ruyangkeji.com/"
+    },
+    "43|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:16",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "43|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.asec-china.com/"
+    },
+    "36|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:17",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:18",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:18",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:18",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:18",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "36|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:18",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sc-shield.com/"
+    },
+    "47|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "47|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:19",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunvua.com/"
+    },
+    "39|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:30",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:30",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:30",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:30",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:36",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:36",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:36",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:36",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:42",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:42",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:43",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "39|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:43",
+      "steps": [
+        "试抓 ProductInfoCategory?categoryId=910821,91 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.cnten.com/"
+    },
+    "49|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:57",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:28:58",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:00",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:02",
+      "steps": [
+        "试抓 12 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:14",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:16",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:16",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:17",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "49|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:28",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "51|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:30",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "49|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:31",
+      "steps": [
+        "试抓 13 → 1 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "51|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:31",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:32",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:33",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:34",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:34",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:35",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:36",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:37",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:37",
+      "steps": [
+        "试抓 en200-a1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:38",
+      "steps": [
+        "试抓 en200-r1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "51|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:38",
+      "steps": [
+        "试抓 en200-d1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.witbee.cn/"
+    },
+    "49|home": {
+      "status": "ok",
+      "name": "工业及商业点型可燃气体探测器",
+      "url": "http://www.gghzlaser.com/prodetail/51",
+      "specs": {
+        "供电": "（9~24）VDC",
+        "量程": "（0.00~100）%CH4 或（0.00~100）%LEL（可定制）",
+        "响应时间": "≤10s",
+        "续航": "周一至周五（9时-18时）"
+      },
+      "fetchedAt": "2026/12/10 17:29:44",
+      "steps": [
+        "试抓 11 → 1 项",
+        "抓取成功：工业及商业点型可燃气体探测器（4 项参数）"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "48|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:48",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "49|module": {
+      "status": "ok",
+      "name": "激光甲烷气体传感器模块（家用）",
+      "url": "http://www.gghzlaser.com/prodetail/55",
+      "specs": {
+        "检测原理": "激光",
+        "工作温度": "-10-55 ℃",
+        "续航": "周一至周五（9时-18时）"
+      },
+      "fetchedAt": "2026/12/10 17:29:48",
+      "steps": [
+        "试抓 59 → 1 项",
+        "抓取成功：激光甲烷气体传感器模块（家用）（3 项参数）"
+      ],
+      "site": "http://www.gghzlaser.com/"
+    },
+    "48|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:48",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:53",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:56",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:57",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:29:57",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:02",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:05",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:06",
+      "steps": [
+        "试抓 54.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "48|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:06",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "8|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:07",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:07",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:09",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:09",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:10",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:10",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "48|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:11",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "8|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:11",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:12",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:12",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:13",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:13",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "8|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:14",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.dltxcg.com/"
+    },
+    "55|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:16",
+      "steps": [
+        "试抓 page15?product_id=62 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:16",
+      "steps": [
+        "试抓 page15?product_id=118 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "48|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:16",
+      "steps": [
+        "试抓 54.html?type=56 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.jinka.cn/"
+    },
+    "55|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:16",
+      "steps": [
+        "试抓 page15?product_id=54 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:18",
+      "steps": [
+        "试抓 page15?product_id=118 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:18",
+      "steps": [
+        "试抓 page15?product_id=118 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:18",
+      "steps": [
+        "试抓 page15?product_id=118 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:18",
+      "steps": [
+        "试抓 page15?product_id=118 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:20",
+      "steps": [
+        "试抓 page15?product_id=118 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:21",
+      "steps": [
+        "试抓 page13?product_id=41 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:21",
+      "steps": [
+        "试抓 page13?product_id=113 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:21",
+      "steps": [
+        "试抓 page15?product_id=54 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "55|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:22",
+      "steps": [
+        "试抓 page13?product_id=61 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.iss-ms.com/"
+    },
+    "45|hand": {
+      "status": "ok",
+      "name": "中安探测S350MS拇指式激光甲烷遥测仪 | TDLAS超小",
+      "url": "http://www.zatc-china.com/proinfo/300.html",
+      "specs": {
+        "检测气体": "甲烷（含甲烷的气体，如天然气、瓦斯或类似气体）",
+        "检测原理": "TDLAS可调谐半导体激光吸收光谱技术，非接触式激光检测",
+        "量程": "(0~50000)ppm·m",
+        "遥测距离": "(0-15)m、(0-30)m可选",
+        "响应时间": "0.5s",
+        "供电": "锂电池，DC 3.7V，3400mAh",
+        "续航": "≥8h",
+        "工作温度": "(-25~55)℃",
+        "尺寸": "(122×31×32.5)mm",
+        "报警方式": "声光报警，≥70dB（1米处）",
+        "通信": "4G物联网功能（选配）",
+        "防护等级": "IP68防护等级",
+        "防爆等级": "Ex ia ⅡC T4 Ga / Ex ia ⅢC T200130℃ Da"
+      },
+      "fetchedAt": "2026/12/10 17:30:23",
+      "steps": [
+        "试抓 300.html → 13 项",
+        "抓取成功：中安探测S350MS拇指式激光甲烷遥测仪 | TDLAS超小（13 项参数）"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:25",
+      "steps": [
+        "试抓 29.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:25",
+      "steps": [
+        "试抓 30.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:27",
+      "steps": [
+        "试抓 29.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|ev": {
+      "status": "ok",
+      "name": "中安探测_S350DS电动车燃气巡检仪_泵吸+遥测双模式_激",
+      "url": "http://www.zatc-china.com/proinfo/307.html",
+      "specs": {
+        "检测原理": "泵吸+遥测双模式",
+        "检测气体": "甲烷（CH₄）、乙烷（C₂H₆）",
+        "分辨率": "0.1ppm",
+        "响应时间": "0.01s",
+        "工作温度": "-20℃～60℃",
+        "防护等级": "IP68（@1m，1.5h，防爆证CCRI 25.2220X）",
+        "防爆等级": "Ex ia ⅡC T4 Ga / Ex ia ⅢC T200℃ Da（防爆证CCRI 25.2220X）"
+      },
+      "fetchedAt": "2026/12/10 17:30:27",
+      "steps": [
+        "试抓 307.html → 7 项",
+        "抓取成功：中安探测_S350DS电动车燃气巡检仪_泵吸+遥测双模式_激（7 项参数）"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|uav": {
+      "status": "ok",
+      "name": "中安探测S350US无人机载激光甲烷巡检仪",
+      "url": "http://www.zatc-china.com/proinfo/250.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "检测原理": "激光吸收光谱",
+        "量程": "0-100000ppm.m",
+        "分辨率": "1ppm.m",
+        "响应时间": "0.01秒",
+        "遥测距离": "100m/150m",
+        "灵敏度": "5ppm.m",
+        "工作温度": "-20℃~50℃",
+        "防护等级": "IP68防护等级",
+        "防爆等级": "Ex ia ⅡC T4 Ga / Ex ia ⅢC T200130℃ Da"
+      },
+      "fetchedAt": "2026/12/10 17:30:27",
+      "steps": [
+        "试抓 250.html → 10 项",
+        "抓取成功：中安探测S350US无人机载激光甲烷巡检仪（10 项参数）"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:28",
+      "steps": [
+        "试抓 30.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|home": {
+      "status": "ok",
+      "name": "BT-S370加油站可燃气体探测器_固定式电池供电_LoRa",
+      "url": "http://www.zatc-china.com/proinfo/298.html",
+      "specs": {
+        "检测气体": "甲烷、丙烷、异丁烷",
+        "检测原理": "低功耗红外 / 低功耗催化",
+        "量程": "(3-100)%LEL",
+        "响应时间": "≤30s",
+        "报警设定值": "一级报警 25%LEL；二级报警 50%LEL（可自设）",
+        "报警方式": "声+光",
+        "供电": "电池供电，续航10年",
+        "安装方式": "磁吸式 + 固定式",
+        "工作温度": "(-25~+55)°C",
+        "防护等级": "IP68防护等级",
+        "防爆等级": "Ex ib ⅡB T4 Gb / Ex ib ⅢB T130℃ Db",
+        "尺寸": "225mm × 240mm × 85mm"
+      },
+      "fetchedAt": "2026/12/10 17:30:30",
+      "steps": [
+        "试抓 298.html → 12 项",
+        "抓取成功：BT-S370加油站可燃气体探测器_固定式电池供电_LoRa（12 项参数）"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:31",
+      "steps": [
+        "试抓 29.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:31",
+      "steps": [
+        "试抓 173.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:32",
+      "steps": [
+        "试抓 29.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "45|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:34",
+      "steps": [
+        "试抓 29.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zatc-china.com/proinfo/269.html"
+    },
+    "57|hand": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:41",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|pump": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:43",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|ethane": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:45",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|mini": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:45",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|vehicle": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:47",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|uav": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:49",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|ev": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:50",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|ptz": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:51",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|home": {
+      "status": "ok",
+      "name": "家用可燃气体探测器JT-AM5301-JG",
+      "url": "https://www.gassensor.com.cn/HomeAlarm/info_itemid_2007.html",
+      "specs": {
+        "检测原理": "可调谐半导体激光吸收光谱技术(TDLAS)",
+        "量程": "0~100%LEL",
+        "报警设定值": "10%LEL(5~25%LEL可调)",
+        "响应时间": "15s~60s（低限报警设定值2倍浓度下）",
+        "报警方式": "声光报警/手机APP推送",
+        "尺寸": "112*112*34(mm)",
+        "通信": "NB-loT"
+      },
+      "fetchedAt": "2026/12/10 17:30:52",
+      "steps": [
+        "试抓 info_itemid_2007.html → 7 项",
+        "抓取成功：家用可燃气体探测器JT-AM5301-JG（7 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|fixed": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:52",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "54|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "57|fiber": {
+      "status": "ok",
+      "name": "NMP气体检测器",
+      "url": "https://www.gassensor.com.cn/ThermalRunaway/info_itemid_1902.html",
+      "specs": {
+        "检测原理": "非分光红外原理(NDIR)",
+        "量程": "0-100%LEL",
+        "报警设定值": "15%LEL~50%LEL(默认25%LEL，可设定)",
+        "通信": "DC4～20mA(阻性负载300Ω以下)、RS485(默认9600波特率)",
+        "供电": "24VDC±10%",
+        "预热时间": "≤30min",
+        "工作温度": "被测气体温度：0～160℃(通常情况)",
+        "传感器寿命": "≥5年",
+        "防爆等级": "ExdbIICT3Gb"
+      },
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "试抓 info_itemid_1902.html → 9 项",
+        "抓取成功：NMP气体检测器（9 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "57|module": {
+      "status": "ok",
+      "name": "激光甲烷传感器Gasboard-2501-05E",
+      "url": "https://www.gassensor.com.cn/HouseholdMethaneMensor/info_itemid_2012.html",
+      "specs": {
+        "量程": "0%~100%LEL",
+        "检测原理": "可调谐半导体激光吸收光谱技术(TDLAS)",
+        "响应时间": "15s~60s（低限报警设定值2倍浓度下）",
+        "工作温度": "-10℃～55℃",
+        "供电": "3.3V~5.5V",
+        "尺寸": "79*18*17.6(mm)",
+        "重量": "≤20g",
+        "传感器寿命": "10年"
+      },
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "试抓 info_itemid_2012.html → 8 项",
+        "抓取成功：激光甲烷传感器Gasboard-2501-05E（8 项参数）"
+      ],
+      "site": "https://www.gassensor.com.cn"
+    },
+    "54|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:54",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:54",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:30:54",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|home": {
+      "status": "ok",
+      "name": "非控温超低功耗激光甲烷传感器H408——电池版家用可燃气体探",
+      "url": "https://www.tsingsensor.com/display.php?id=124",
+      "specs": {
+        "检测气体": "甲烷",
+        "检测原理": "TD-LAS",
+        "量程": "3-100%LEL",
+        "响应时间": "T 90 <20s",
+        "供电": "3.0V~5.0V",
+        "工作温度": "-10℃~+55℃",
+        "尺寸": "79mmx20.4mmx15.1mm"
+      },
+      "fetchedAt": "2026/12/10 17:30:56",
+      "steps": [
+        "试抓 display.php?id=124 → 7 项",
+        "抓取成功：非控温超低功耗激光甲烷传感器H408——电池版家用可燃气体探（7 项参数）"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "59|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:02",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "54|mini": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:03",
+      "steps": [
+        "官网不可达：fetch failed"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "54|module": {
+      "status": "ok",
+      "name": "非控温超低功耗激光甲烷传感器H408——电池版家用可燃气体探",
+      "url": "https://www.tsingsensor.com/display.php?id=124",
+      "specs": {
+        "检测气体": "甲烷",
+        "检测原理": "TD-LAS",
+        "量程": "3-100%LEL",
+        "响应时间": "T 90 <20s",
+        "供电": "3.0V~5.0V",
+        "工作温度": "-10℃~+55℃",
+        "尺寸": "79mmx20.4mmx15.1mm"
+      },
+      "fetchedAt": "2026/12/10 17:31:04",
+      "steps": [
+        "试抓 display.php?id=124 → 7 项",
+        "抓取成功：非控温超低功耗激光甲烷传感器H408——电池版家用可燃气体探（7 项参数）"
+      ],
+      "site": "https://www.tsingsensor.com/"
+    },
+    "59|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:04",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:10",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:11",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:12",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:13",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|home": {
+      "status": "ok",
+      "name": "激光式复合型家用可燃气体报警器(天然气+一氧化碳) JTM-",
+      "url": "https://www.heiman.com.cn/product/index.php?type=detail&id=168",
+      "specs": {
+        "检测气体": "甲烷(CH₄)、一氧化碳(CO)",
+        "供电": "AC220V/50Hz(电源适配器)",
+        "预热时间": "约30秒",
+        "报警设定值": "甲烷：8%LEL一氧化碳：150×10⁻⁶体积分数",
+        "量程": "甲烷：0～100%LEL一氧化碳：0～999×10⁻⁶体积分数",
+        "精度": "甲烷：±3%LEL一氧化碳：±50×10⁻⁶体积分数",
+        "报警方式": "声光报警",
+        "工作温度": "-10℃ ~ +55℃",
+        "传感器寿命": "10年",
+        "安装方式": "壁挂",
+        "尺寸": "133.8×90.2×38.25mm",
+        "执行标准": "GB 15322.2-2019"
+      },
+      "fetchedAt": "2026/12/10 17:31:17",
+      "steps": [
+        "试抓 index.php?type=detail&id=168 → 12 项",
+        "抓取成功：激光式复合型家用可燃气体报警器(天然气+一氧化碳) JTM-（12 项参数）"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:19",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:20",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "60|hand": {
+      "status": "ok",
+      "name": "LGC-100激光甲烷遥测仪",
+      "url": "https://www.cce-china.com/products/42.html",
+      "specs": {
+        "检测气体": "甲烷（CH4）",
+        "工作温度": "-20℃～+50℃",
+        "遥测距离": "0～30m",
+        "检测原理": "可调谐二极管激光吸收光谱技术（TDLAS）",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "防护等级": "IP66",
+        "供电": "3.6VDC不可拆卸锂离子电池"
+      },
+      "fetchedAt": "2026/12/10 17:31:20",
+      "steps": [
+        "试抓 42.html → 7 项",
+        "抓取成功：LGC-100激光甲烷遥测仪（7 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "59|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:20",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "60|mini": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:21",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|pump": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:21",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|ethane": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:22",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|vehicle": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:22",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|ev": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:22",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|uav": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:23",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|ptz": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:23",
+      "steps": [
+        "试抓 24.html → 2 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|fixed": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:24",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|home": {
+      "status": "ok",
+      "name": "JT-HD3020家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/27.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～20%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:24",
+      "steps": [
+        "试抓 22.html → 1 项",
+        "抓取成功：JT-HD3020家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|module": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:24",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "60|fiber": {
+      "status": "ok",
+      "name": "JT-HD3050家用可燃气体探测器",
+      "url": "https://www.cce-china.com/products/68.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "供电": "AC220V±15%",
+        "量程": "0～100%LEL",
+        "报警方式": "声光报警"
+      },
+      "fetchedAt": "2026/12/10 17:31:25",
+      "steps": [
+        "试抓 73.html → 0 项",
+        "抓取成功：JT-HD3050家用可燃气体探测器（4 项参数）"
+      ],
+      "site": "https://www.cce-china.com"
+    },
+    "59|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:25",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "59|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:27",
+      "steps": [
+        "试抓 ?type=list&classid=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.heiman.com.cn"
+    },
+    "53|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:50",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:51",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:55",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:31:56",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:19",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:22",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:26",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:28",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "53|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:47",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "58|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:49",
+      "steps": [
+        "试抓 index_2.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "53|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:50",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "58|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:50",
+      "steps": [
+        "试抓 index_2.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:51",
+      "steps": [
+        "试抓 index_2.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "53|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:51",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "58|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "产品页不可达：https://www.sunnyinfraredoptics.cn/products/index_2.html",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|uav": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|ptz": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|fixed": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|home": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|module": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|fiber": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "58|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "产品页不可达：https://www.sunnyinfraredoptics.cn/products/index_2.html",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "53|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "试抓 ?16_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.xuouyiqi.com/"
+    },
+    "62|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "58|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "产品页不可达：https://www.sunnyinfraredoptics.cn/sitemap.xml",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.sunnyinfraredoptics.cn"
+    },
+    "62|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:52",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "62|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:53",
+      "steps": [
+        "候选产品页 0 个：",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.9-heng.com"
+    },
+    "61|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:32:58",
+      "steps": [
+        "试抓 index.php?m=content&c=index&a=lists&cati → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "产品页不可达：https://www.xinhaosi.com/index.php?m=content&c=index&a=lists&catid=110",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|ev": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "产品页不可达：https://www.xinhaosi.com/index.php?m=content&c=index&a=lists&catid=110",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "产品页不可达：https://www.xinhaosi.com/index.php?m=content&c=index&a=lists&catid=110",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|uav": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|fixed": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|ptz": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|home": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|fiber": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|module": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "61|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:01",
+      "steps": [
+        "产品页不可达：https://www.xinhaosi.com/index.php?m=content&c=index&a=lists&catid=110",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.xinhaosi.com"
+    },
+    "3|hand": {
+      "status": "ok",
+      "name": "HRLD200手持激光甲烷遥测仪",
+      "url": "http://www.hanwei.cn/safe_detail_9/HRLD200.html",
+      "specs": {
+        "检测气体": "CH4",
+        "检测原理": "可调谐半导体激光吸收光谱技术",
+        "灵敏度": "5ppm · m",
+        "量程": "0 ～ 5 0000ppm · m",
+        "遥测距离": "0-5 0 米",
+        "响应时间": "T90 < 0.1s",
+        "精度": "≤± 3%FS",
+        "工作温度": "-20 ℃～ 50 ℃",
+        "防爆等级": "本质安全型",
+        "防护等级": "IP68",
+        "重量": "约 380g",
+        "供电": "DC3.7V （ 3.7V Li-ion, LIC26650-50 ） ， 可充电电池",
+        "续航": "10h",
+        "传感器寿命": "10 年",
+        "报警方式": "声光振动报警，报警阈值可在 0 ～ 9999 ppm · m 区间加以设置。",
+        "通信": "蓝牙"
+      },
+      "fetchedAt": "2026/12/10 17:33:20",
+      "steps": [
+        "试抓 HRLD200.html → 16 项",
+        "抓取成功：HRLD200手持激光甲烷遥测仪（16 项参数）"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:34",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:34",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:34",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:33:52",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:06",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:06",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:06",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "3|fixed": {
+      "status": "ok",
+      "name": "GTQ-WD6200固定式气体探测器",
+      "url": "http://www.hanwei.cn/safe_detail_1/GTQ-WD6200.html",
+      "specs": {
+        "检测气体": "可燃气体、毒气、氧气",
+        "检测原理": "催化燃烧式、电化学式",
+        "响应时间": "t90≤15s(视不同检测气体)",
+        "防护等级": "IP66/IP67",
+        "工作温度": "-40℃～+70℃",
+        "尺寸": "130mmx209mm x116mm"
+      },
+      "fetchedAt": "2026/12/10 17:34:12",
+      "steps": [
+        "试抓 GTQ-WD6200.html → 6 项",
+        "抓取成功：GTQ-WD6200固定式气体探测器（6 项参数）"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "63|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:14",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:15",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:17",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:18",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:20",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:21",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:23",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:25",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "3|home": {
+      "status": "ok",
+      "name": "JT-KBA6红外家用可燃气体探测器",
+      "url": "http://www.hanwei.cn/pro_detail/JT-KBA6.html",
+      "specs": {
+        "检测气体": "甲烷",
+        "报警方式": "本地声/光报警，远程联网报警",
+        "供电": "锂电池供电(DC3.6V;8500mAh)",
+        "响应时间": "≤30s",
+        "通信": "单机/NB-lot/4G-Cat.1 可选",
+        "量程": "0~100%LEL",
+        "传感器寿命": "10年",
+        "工作温度": "-10℃~55℃",
+        "防护等级": "IP30",
+        "重量": "约 168g(含电池)",
+        "尺寸": "98x76.5x31.5mm",
+        "安装方式": "壁挂式、背胶粘贴式(可选)"
+      },
+      "fetchedAt": "2026/12/10 17:34:25",
+      "steps": [
+        "试抓 JT-KBA6.html → 12 项",
+        "抓取成功：JT-KBA6红外家用可燃气体探测器（12 项参数）"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "63|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:27",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:27",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:28",
+      "steps": [
+        "试抓 service-network-list → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "63|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:28",
+      "steps": [
+        "产品页不可达：https://jyznxf.com/tag/6",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://jyznxf.com/"
+    },
+    "3|module": {
+      "status": "ok",
+      "name": "车用二氧化碳气体传感器",
+      "url": "http://www.hanwei.cn/pro_detail/MH-V1512A-LGC.html",
+      "specs": {
+        "检测气体": "二氧化碳",
+        "量程": "400~10000ppm 范围内可选（详见表 2）",
+        "预热时间": "20s",
+        "响应时间": "T90 < 60s",
+        "工作温度": "-40℃～85℃",
+        "精度": "二氧化碳"
+      },
+      "fetchedAt": "2026/12/10 17:34:30",
+      "steps": [
+        "试抓 MH-V1512A-LGC.html → 6 项",
+        "抓取成功：车用二氧化碳气体传感器（6 项参数）"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "65|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:32",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:32",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:32",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:33",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:33",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:33",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:34",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:35",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:35",
+      "steps": [
+        "试抓 list_134_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:36",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:36",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "65|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:36",
+      "steps": [
+        "试抓 list_122_1.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.empaer.com"
+    },
+    "70|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:37",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:37",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:37",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:37",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:37",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:38",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:38",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:38",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:38",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:39",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "70|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:39",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "3|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:39",
+      "steps": [
+        "试抓 98.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.hanwei.cn/"
+    },
+    "70|home": {
+      "status": "ok",
+      "name": "燃气报警器",
+      "url": "http://www.jikaida.com/kongqijiashiqi/158.html",
+      "specs": {
+        "执行标准": "GB13522.2-2019",
+        "供电": "AC 220 V",
+        "检测气体": "丙烷（C3H8）",
+        "报警设定值": "10 %LEL"
+      },
+      "fetchedAt": "2026/12/10 17:34:40",
+      "steps": [
+        "试抓 158.html → 4 项",
+        "抓取成功：燃气报警器（4 项参数）"
+      ],
+      "site": "http://www.jikaida.com"
+    },
+    "64|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:41",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:41",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:41",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:43",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:44",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:44",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:44",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:45",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:46",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:46",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:46",
+      "steps": [
+        "试抓 product.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "64|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:47",
+      "steps": [
+        "试抓 info.html?id=476 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.jbufa.com/"
+    },
+    "85|hand": {
+      "status": "ok",
+      "name": "手持式激光甲烷遥测仪 立即询价",
+      "url": "https://www.tlcssk.com/product/849.html",
+      "specs": {
+        "检测气体": "甲烷（CH4）",
+        "检测原理": "激光遥测",
+        "量程": "0~100000 ppm.m",
+        "响应时间": "≤ 0.1s",
+        "续航": "≥ 8 h",
+        "防护等级": "IP66",
+        "防爆等级": "Ex ib IIC T4 Gb",
+        "工作温度": "-20℃ ~ 50℃"
+      },
+      "fetchedAt": "2026/12/10 17:34:49",
+      "steps": [
+        "试抓 849.html → 8 项",
+        "抓取成功：手持式激光甲烷遥测仪 立即询价（8 项参数）"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:51",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:51",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:52",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:53",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:55",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:56",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:57",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:34:58",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:00",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:00",
+      "steps": [
+        "试抓  → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "85|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:01",
+      "steps": [
+        "试抓 837.html → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.tlcssk.com/"
+    },
+    "73|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:03",
+      "steps": [
+        "试抓 product.html?page=3 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|pump": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:04",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:04",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:05",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:07",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:07",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|uav": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:08",
+      "steps": [
+        "试抓 product.html?page=5 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|ptz": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:08",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|fixed": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:10",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|home": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:11",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|module": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:11",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "73|fiber": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:12",
+      "steps": [
+        "试抓 product.html?page=7 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "https://www.bjltsj.com/"
+    },
+    "72|hand": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:13",
+      "steps": [
+        "试抓 product.asp?catid=110&fcatid=0 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|mini": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:13",
+      "steps": [
+        "试抓 product.asp?catid=110&fcatid=0 → 0 项",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|pump": {
+      "status": "ok",
+      "name": "矿用泵吸式多参数气体测定器",
+      "url": "http://www.zadz.net/proinfo.asp?productsid=1832&catid=121&fcatid=15",
+      "specs": {
+        "检测气体": "甲烷（ CH 4 ）（催化/红外可选）",
+        "量程": "0.00～4.00 %VOL",
+        "分辨率": "0.01%VOL",
+        "响应时间": "≤20s",
+        "防护等级": "IP65"
+      },
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "产品页不可达：http://www.zadz.net/proinfo.asp?productsid=1738&catid=107&fcatid=104",
+        "抓取成功：矿用泵吸式多参数气体测定器（5 项参数）"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|uav": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|ethane": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "产品页不可达：http://www.zadz.net/product.asp?catid=110&fcatid=0",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|ptz": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|fixed": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|home": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|module": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|fiber": {
+      "status": "fail",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:14",
+      "steps": [
+        "官网不可达：HTTP 403"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|vehicle": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:15",
+      "steps": [
+        "产品页不可达：http://www.zadz.net/product.asp?catid=110&fcatid=0",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zadz.net/"
+    },
+    "72|ev": {
+      "status": "empty",
+      "name": "",
+      "url": "",
+      "specs": {},
+      "fetchedAt": "2026/12/10 17:35:15",
+      "steps": [
+        "产品页不可达：http://www.zadz.net/product.asp?catid=110&fcatid=0",
+        "未在该官网找到该品类的可解析参数页"
+      ],
+      "site": "http://www.zadz.net/"
+    }
+  }
+}
