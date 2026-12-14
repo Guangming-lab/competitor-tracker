@@ -1910,7 +1910,7 @@
 
 
 
-  /* ===== 营销工作视图 v35 ===== */
+  /* ===== 营销工作视图 v36 ===== */
 
 
 
@@ -2330,7 +2330,7 @@
 
 
 
-      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-14 09:49 ｜ 版本 v35 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
+      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-14 10:17 ｜ 版本 v36 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
 
 
 
@@ -2378,7 +2378,7 @@
 
 
 
-  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v35 · 2026-12-14</span>
+  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v36 · 2026-12-14</span>
 
 
 
@@ -2754,11 +2754,11 @@
 
 
 
-      <button id="mkGrabBtn" class="mk-btn" onclick="mkGrab()" title="本机预览时实时抓取；线上静态版使用预生成官网缓存">↻ 抓取官网并对比</button>
+      <button id="mkGrabBtn" class="mk-btn" onclick="mkGrab()" title="现场实时抓取所选厂家官网的对应产品，抓不到自动回退缓存">↻ 抓取官网并对比</button>
 
 
 
-      <button class="mk-btn" onclick="mkGrab(true)" title="本机预览时可实时重抓官网；线上静态版使用预生成缓存">强制重抓</button>
+      <button class="mk-btn" onclick="mkGrab(true)" title="忽略缓存，强制去官网现场重抓（较慢）">强制重抓</button>
 
 
 
@@ -7618,11 +7618,11 @@ document.getElementById('loginUser').addEventListener('keydown', function(e) { i
 
 
 
-var BUILD_TIME = '2026-12-14 09:49';
+var BUILD_TIME = '2026-12-14 10:17';
 
 
 
-var BUILD_VERSION = 'v35';  // 数据更新时间（每次部署时更新，精确到分钟）
+var BUILD_VERSION = 'v36';  // 数据更新时间（每次部署时更新，精确到分钟）
 
 
 
@@ -8122,7 +8122,7 @@ document.addEventListener('keydown', function(e) {
 
 
 
-  var LOCAL_BUILD = '2026-12-14 09:49';
+  var LOCAL_BUILD = '2026-12-14 10:17';
 
 
 
@@ -8190,7 +8190,7 @@ document.addEventListener('keydown', function(e) {
 
 
 
-/* ===== 营销工作视图 v35 ===== */
+/* ===== 营销工作视图 v36 ===== */
 
 
 
@@ -8211,6 +8211,7 @@ var MK_PROV={'北京':'华北','天津':'华北','河北':'华北','山西':'华
 
 
 var MK_STATIC=!/^(127.0.0.1|localhost)$/.test(location.hostname),mkSel={},MK_DISC={},MK_LIVE={},MK_CACHE={},mkApiOK=true,mkLeads=[],mkReady=false,mkCell=null;
+var MK_API_BASE='https://competitor-live-fetch.app.workbuddy.host/',MK_API_QS='sharecode=LVICZPQNSQ&';  // 在线实时抓取后端：根地址(含结尾斜杠) + 分享码查询串；本地预览不用，抓取失败自动回退缓存
 
 
 
@@ -8291,7 +8292,7 @@ function mkEnsureCache(cb){
       cbs.forEach(function(f){try{f(false)}catch(e){}});
     });
 }
-function mkLoadFetch(){fetch('products.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.records)MK_LIVE=d.records}).catch(function(){});fetch('discovered.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.records){MK_CACHE=d.records;window.MK_CACHE_TIME=d.fetchedAt||'';mkRenderCompare();document.getElementById('mkGrabStatus').textContent='预生成官网发现缓存：'+(d.fetchedAt||'')}}).catch(function(){})}
+function mkLoadFetch(){fetch('products.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.records)MK_LIVE=d.records}).catch(function(){});fetch('discovered.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.records){MK_CACHE=d.records;window.MK_CACHE_TIME=d.fetchedAt||'';mkRenderCompare();document.getElementById('mkGrabStatus').textContent='已加载官网缓存（点抓取按钮可现场实时抓取）：'+(d.fetchedAt||'')}}).catch(function(){})}
 
 
 
@@ -8302,83 +8303,56 @@ function mkFallback(c,g){var it=(g.items||[]).filter(function(x){return String(x
 function mkGrab(force){
 
 
-
   var cids=Object.keys(mkSel).filter(function(k){return mkSel[k]}),st=document.getElementById('mkGrabStatus');
-
-
-
   if(!cids.length){st.textContent='请先在上方勾选厂家';return}
 
-
-
-  if(!mkApiOK||MK_STATIC||location.protocol==='file:'){
+  // 判定实时抓取通道：本地预览走相对 api/；线上走 MK_API_BASE；都没有则回退缓存
+  var liveBase = (!MK_STATIC && location.protocol!=='file:') ? '' : (MK_API_BASE ? MK_API_BASE : null);
+  if(!mkApiOK) liveBase=null;
+  if(liveBase===null){
     st.textContent='正在加载官网产品缓存…';
     mkEnsureCache(function(loaded){
       var g0=mkCat(),hit=0;
       cids.forEach(function(id){var rec=MK_CACHE[String(id)+'|'+g0.key];if(rec&&rec.specs&&Object.keys(rec.specs).length){MK_DISC[id]=rec;hit++}});
       mkRenderCompare();
       var cacheTime=(window.MK_CACHE_TIME||'');
-      st.textContent=hit? ('已用预生成官网缓存对比 '+hit+' 家'+(cacheTime?'（'+cacheTime+'）':'')+' · 静态站无法实时直连官网，实时抓取请在本机运行预览服务器') : ('该品类'+g0.name+'暂无预生成缓存'+(loaded?'':'（缓存加载失败，请检查网络）')+'；可勾选其他品类或在单机版实时抓取');
+      st.textContent=hit? ('已用预生成官网缓存对比 '+hit+' 家'+(cacheTime?'（'+cacheTime+'）':'')+' · 实时通道暂不可用') : ('该品类'+g0.name+'暂无预生成缓存'+(loaded?'':'（缓存加载失败，请检查网络）')+'；可勾选其他品类重试');
     });
     return
   }
 
+  var g=mkCat(),btn=document.getElementById('mkGrabBtn');btn.disabled=true;st.textContent='正在去 '+cids.length+' 家官网现场抓取（'+g.name+'）…';
 
-
-  var g=mkCat(),btn=document.getElementById('mkGrabBtn');btn.disabled=true;st.textContent='正在去 '+cids.length+' 家官网发现该品类产品…';
-
-
-
-  var i=0,done=0,fail=0;
-
-
+  var i=0,done=0,fail=0,liveOk=0;
 
   function task(){
-
-
-
     if(i>=cids.length){
-
-
-
       btn.disabled=false;mkRenderCompare();
-
-
-
-      st.textContent='完成 '+done+' 家'+(fail?'，'+fail+' 家未抓到（已保留快照或标注）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
-
-
-
+      if(liveOk===0 && fail>0){
+        st.textContent='现场抓取未成功，正在回退预生成缓存…';
+        mkEnsureCache(function(loaded){
+          var g0=mkCat(),hit=0;
+          cids.forEach(function(id){var rec=MK_CACHE[String(id)+'|'+g0.key];if(rec&&rec.specs&&Object.keys(rec.specs).length){MK_DISC[id]=rec;hit++}});
+          mkRenderCompare();
+          st.textContent=hit? ('已回退预生成缓存 '+hit+' 家（实时通道不可用）') : ('现场抓取与缓存均不可用，请稍后重试');
+        });
+      }else{
+        st.textContent='实时抓取完成 '+done+' 家'+(fail?'，'+fail+' 家未抓到（已标注）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
+      }
       return;
-
-
-
     }
 
-
-
     var id=cids[i++],c=companies.filter(function(x){return String(x.id)===String(id)})[0]||{},site=c.website;
-
-
-
     if(!site){MK_DISC[id]={status:'fail',name:'',url:'',specs:{},steps:['该厂家未收录官网'],fetchedAt:''};fail++;task();return}
 
-
-
-    var u='api/discover?site='+encodeURIComponent(site)+'&cat='+encodeURIComponent(g.key)+(force?'&refresh=1':'');
-
-
-
-    fetch(u,{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){MK_DISC[id]=d;if(d.status==='ok')done++;else fail++}).catch(function(e){MK_DISC[id]={status:'fail',steps:[String(e.message||e).slice(0,50)],specs:{}};fail++;mkApiOK=false}).then(task)
-
-
-
+    var u=liveBase+'api/discover?'+(MK_STATIC?MK_API_QS:'')+'site='+encodeURIComponent(site)+'&cat='+encodeURIComponent(g.key)+(force?'&refresh=1':'')+'&t='+Date.now();
+    fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(d){
+      MK_DISC[id]=d;
+      if(d&&d.status==='ok'){done++;liveOk++}else{fail++}
+    }).catch(function(e){MK_DISC[id]={status:'fail',steps:[String(e.message||e).slice(0,50)],specs:{}};fail++}).then(task)
   }
 
-
-
   for(var k=0;k<Math.min(2,cids.length);k++)task();
-
 
 
 }
