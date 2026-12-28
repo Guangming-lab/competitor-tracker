@@ -2330,7 +2330,7 @@
 
 
 
-      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 09:18 ｜ 版本 v37 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
+      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 10:12 ｜ 版本 v38 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
 
 
 
@@ -2378,7 +2378,7 @@
 
 
 
-  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v37 · 2026-12-28</span>
+  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v38 · 2026-12-28</span>
 
 
 
@@ -7618,11 +7618,11 @@ document.getElementById('loginUser').addEventListener('keydown', function(e) { i
 
 
 
-var BUILD_TIME = '2026-12-28 09:18';
+var BUILD_TIME = '2026-12-28 10:12';
 
 
 
-var BUILD_VERSION = 'v37';  // 数据更新时间（每次部署时更新，精确到分钟）
+var BUILD_VERSION = 'v38';  // 数据更新时间（每次部署时更新，精确到分钟）
 
 
 
@@ -8122,7 +8122,7 @@ document.addEventListener('keydown', function(e) {
 
 
 
-  var LOCAL_BUILD = '2026-12-28 09:18';
+  var LOCAL_BUILD = '2026-12-28 10:12';
 
 
 
@@ -8337,7 +8337,15 @@ function mkGrab(force){
           st.textContent=hit? ('已回退预生成缓存 '+hit+' 家（实时通道不可用）') : ('现场抓取与缓存均不可用，请稍后重试');
         });
       }else{
-        st.textContent='实时抓取完成 '+done+' 家'+(fail?'，'+fail+' 家未抓到（已标注）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
+        var missNames=[];
+        cids.forEach(function(id){
+          var dd=MK_DISC[id];
+          if(!dd||dd.status!=='ok'){
+            var cc=companies.filter(function(x){return String(x.id)===String(id)})[0]||{};
+            missNames.push(cc.name||id);
+          }
+        });
+        st.textContent='实时抓取成功 '+done+' 家'+(missNames.length?'，未抓到 '+missNames.length+' 家（'+missNames.slice(0,4).join('、')+(missNames.length>4?'等':'')+'：官网无对应文字参数或暂不可达，已保留快照）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
       }
       return;
     }
