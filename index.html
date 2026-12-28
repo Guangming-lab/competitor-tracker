@@ -2330,7 +2330,7 @@
 
 
 
-      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 10:12 ｜ 版本 v39 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
+      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 10:12 ｜ 版本 v40 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
 
 
 
@@ -2378,7 +2378,7 @@
 
 
 
-  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v39 · 2026-12-28</span>
+  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v40 · 2026-12-28</span>
 
 
 
@@ -7618,11 +7618,11 @@ document.getElementById('loginUser').addEventListener('keydown', function(e) { i
 
 
 
-var BUILD_TIME = '2026-12-28 10:42';
+var BUILD_TIME = '2026-12-28 10:45';
 
 
 
-var BUILD_VERSION = 'v39';  // 数据更新时间（每次部署时更新，精确到分钟）
+var BUILD_VERSION = 'v40';  // 数据更新时间（每次部署时更新，精确到分钟）
 
 
 
@@ -8122,7 +8122,7 @@ document.addEventListener('keydown', function(e) {
 
 
 
-  var LOCAL_BUILD = '2026-12-28 10:42';
+  var LOCAL_BUILD = '2026-12-28 10:45';
 
 
 
@@ -8396,7 +8396,7 @@ function mkRenderCompare(){
 
 
   h+='<tr><th>产品简介</th>'+rows.map(function(r){var d=r.d,txt=d.desc||((d.steps&&d.steps.length)?d.steps[d.steps.length-1]:'官网未提供文字说明');return '<td style="font-size:11px;line-height:1.5;color:var(--text-secondary)">'+mkEsc(String(txt).slice(0,150))+'</td>'}).join('')+'</tr>';
-  h+='<tr><th>官网原文</th>'+rows.map(function(r){var d=r.d;return '<td>'+(d.url?'<a href="'+mkEsc(d.url)+'" target="_blank" rel="noopener">'+mkEsc((d.srcName||'官网产品页')+' ↗')+'</a>':'<span style="color:var(--text-tertiary)">无可用链接</span>')+'<br><span style="color:var(--text-tertiary);font-size:11px">'+mkEsc(d.fetchedAt||'')+(d.steps&&d.steps.length?' · '+mkEsc(String(d.steps[d.steps.length-1]).slice(0,34)):'')+'</span></td>'}).join('')+'</tr>';
+  h+='<tr><th>官网原文</th>'+rows.map(function(r){var d=r.d;return '<td>'+(d.url?'<a href="'+mkEsc(d.url)+'" target="_blank" rel="noopener">'+mkEsc((d.srcName||'官网产品页')+' ↗')+'</a>':'<span style="color:var(--text-tertiary)">无可用链接</span>')+(d.specImages&&d.specImages.length?'<br><a href="'+mkEsc(d.specImages[0])+'" target="_blank" rel="noopener">参数指标书('+d.specImages.length+'张) ↗</a>':'')+'<br><span style="color:var(--text-tertiary);font-size:11px">'+mkEsc(d.fetchedAt||'')+(d.steps&&d.steps.length?' · '+mkEsc(String(d.steps[d.steps.length-1]).slice(0,34)):'')+'</span></td>'}).join('')+'</tr>';
 
 
 
