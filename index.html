@@ -1955,6 +1955,10 @@
 
 
   .mk-chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .mk-gas{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--border-strong);border-radius:999px;padding:5px 11px;font-size:11px;cursor:pointer;background:#fff;color:var(--text-secondary);transition:.15s;user-select:none}
+  .mk-gas:hover{border-color:var(--primary);color:var(--primary)}
+  .mk-gas.on{border-color:var(--primary);background:rgba(37,99,235,.09);color:var(--primary);font-weight:600}
+  .mk-gas input{margin:0;width:12px;height:12px;accent-color:var(--primary)}
 
 
 
@@ -2330,7 +2334,7 @@
 
 
 
-      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 10:12 ｜ 版本 v40 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
+      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 10:12 ｜ 版本 v41 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
 
 
 
@@ -2378,7 +2382,7 @@
 
 
 
-  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v40 · 2026-12-28</span>
+  <span id="mkPreviewTag" style="margin-left:auto;font-size:11px;color:var(--text-tertiary);align-self:center">v41 · 2026-12-28</span>
 
 
 
@@ -2665,6 +2669,16 @@
       <span id="mkCount" class="mk-sub" style="margin:0"></span>
 
 
+
+    </div>
+
+
+
+    <div class="mk-chips" style="margin-bottom:0;align-items:center">
+
+      <span class="mk-sub" style="margin:0;font-weight:600">检测气体：</span>
+
+      <div id="mkGasBox" style="display:flex;flex-wrap:wrap;gap:6px"></div>
 
     </div>
 
@@ -7618,11 +7632,11 @@ document.getElementById('loginUser').addEventListener('keydown', function(e) { i
 
 
 
-var BUILD_TIME = '2026-12-28 10:45';
+var BUILD_TIME = '2026-12-28 11:39';
 
 
 
-var BUILD_VERSION = 'v40';  // 数据更新时间（每次部署时更新，精确到分钟）
+var BUILD_VERSION = 'v41';  // 数据更新时间（每次部署时更新，精确到分钟）
 
 
 
@@ -8122,7 +8136,7 @@ document.addEventListener('keydown', function(e) {
 
 
 
-  var LOCAL_BUILD = '2026-12-28 10:45';
+  var LOCAL_BUILD = '2026-12-28 11:39';
 
 
 
@@ -8247,15 +8261,39 @@ function mkSwitch(v){['main','compare','map'].forEach(function(k){var el=documen
 
 
 
-function mkInit(){mkReady=true;var sel=document.getElementById('mkCat');MK_CATALOG.forEach(function(g){var o=document.createElement('option');o.value=g.key;o.textContent=g.name;sel.appendChild(o)});['mkHeatRegion','mkLeadRegion'].forEach(function(id){MK_REG.forEach(function(r){var o=document.createElement('option');o.value=r;o.textContent=r;document.getElementById(id).appendChild(o)})});MK_IND.forEach(function(i){var o=document.createElement('option');o.value=i;o.textContent=i;document.getElementById('mkLeadIndustry').appendChild(o)});mkBuildLeads();mkRenderKpis();mkRenderCompanies();mkOnCatChange();mkRenderHeat();mkRenderLeads();mkLoadFetch()}
+function mkInit(){mkReady=true;var sel=document.getElementById('mkCat');MK_CATALOG.forEach(function(g){var o=document.createElement('option');o.value=g.key;o.textContent=g.name;sel.appendChild(o)});['mkHeatRegion','mkLeadRegion'].forEach(function(id){MK_REG.forEach(function(r){var o=document.createElement('option');o.value=r;o.textContent=r;document.getElementById(id).appendChild(o)})});MK_IND.forEach(function(i){var o=document.createElement('option');o.value=i;o.textContent=i;document.getElementById('mkLeadIndustry').appendChild(o)});mkBuildLeads();mkRenderKpis();mkRenderCompanies();mkRenderGas();mkRenderHeat();mkRenderLeads();mkLoadFetch()}
 
 
 
+    var MK_GAS=['CH4'];
+    var MK_GAS_OPTS=[['CH4','甲烷 CH4'],['C2H6','乙烷 C2H6'],['C3H8','丙烷 C3H8'],['CO','一氧化碳 CO'],['H2S','硫化氢 H2S'],['CO2','二氧化碳 CO2'],['O2','氧气 O2'],['NH3','氨气 NH3'],['H2','氢气 H2'],['C2H2','乙炔 C2H2'],['VOC','VOC 挥发有机物']];
+    var MK_GAS_WORDS={CH4:['ch4','甲烷','天然气','沼气','瓦斯'],C2H6:['c2h6','乙烷','甲乙烷'],C3H8:['c3h8','丙烷','液化气'],CO:['一氧化碳','co检测','co气体','煤气'],H2S:['h2s','硫化氢'],CO2:['co2','二氧化碳'],O2:['o2','氧气'],NH3:['nh3','氨气'],H2:['h2','氢气'],C2H2:['c2h2','乙炔'],VOC:['voc','挥发性有机物','非甲烷总烃']};
+    function mkGasLabel(){return MK_GAS.length?MK_GAS.map(function(g){var o=MK_GAS_OPTS.filter(function(x){return x[0]===g})[0];return o?o[1]:g}).join('、'):'不限'}
+    function mkGasHit(d){
+      if(!MK_GAS.length)return true;
+      var sp=(d&&d.specs)||{};
+      var t=[(d&&d.name)||'',(d&&d.desc)||'',sp['检测气体']||'',sp['检测对象']||'',((d&&d.steps)||[]).join(' ')].join(' ').toLowerCase();
+      return MK_GAS.some(function(g){return (MK_GAS_WORDS[g]||[]).some(function(w){return t.indexOf(w)>=0})});
+    }
+    function mkToggleGas(g,on){
+      if(g==='__ALL__'){MK_GAS=[]}
+      else{
+        var i=MK_GAS.indexOf(g);
+        if(on&&i<0)MK_GAS.push(g);else if(!on&&i>=0)MK_GAS.splice(i,1);
+      }
+      mkRenderGas();
+    }
+    function mkRenderGas(){
+      var box=document.getElementById('mkGasBox');if(!box)return;
+      box.innerHTML='<label class="mk-gas'+(MK_GAS.length===0?' on':'')+'"><input type="checkbox" '+(MK_GAS.length===0?'checked':'')+' onchange="mkToggleGas(\'__ALL__\',this.checked)">不限</label>'
+        +MK_GAS_OPTS.map(function(o){var on=MK_GAS.indexOf(o[0])>=0;return '<label class="mk-gas'+(on?' on':'')+'"><input type="checkbox" '+(on?'checked':'')+' onchange="mkToggleGas(\''+o[0]+'\',this.checked)">'+o[1]+'</label>'}).join('');
+      mkOnCatChange();
+    }
 function mkCat(){return MK_CATALOG.filter(function(g){return g.key===document.getElementById('mkCat').value})[0]||MK_CATALOG[0]}
 
 
 
-function mkOnCatChange(){var g=mkCat();document.getElementById('mkCount').textContent='已选品类：'+g.name+'（目录已收录 '+g.items.length+' 款）';Object.keys(MK_DISC).forEach(function(k){delete MK_DISC[k]});mkRenderCompanies();mkRenderCompare()}
+function mkOnCatChange(){var g=mkCat();document.getElementById('mkCount').textContent='已选品类：'+g.name+'（目录已收录 '+g.items.length+' 款） · 检测气体：'+mkGasLabel();Object.keys(MK_DISC).forEach(function(k){delete MK_DISC[k]});mkRenderCompanies();mkRenderCompare()}
 
 
 
@@ -8313,7 +8351,7 @@ function mkGrab(force){
     st.textContent='正在加载官网产品缓存…';
     mkEnsureCache(function(loaded){
       var g0=mkCat(),hit=0;
-      cids.forEach(function(id){var rec=MK_CACHE[String(id)+'|'+g0.key];if(rec&&rec.specs&&Object.keys(rec.specs).length){MK_DISC[id]=rec;hit++}});
+      cids.forEach(function(id){var rec=MK_CACHE[String(id)+'|'+g0.key];if(rec&&mkGasHit(rec)&&rec.specs&&Object.keys(rec.specs).length){MK_DISC[id]=rec;hit++}});
       mkRenderCompare();
       var cacheTime=(window.MK_CACHE_TIME||'');
       st.textContent=hit? ('已用预生成官网缓存对比 '+hit+' 家'+(cacheTime?'（'+cacheTime+'）':'')+' · 实时通道暂不可用') : ('该品类'+g0.name+'暂无预生成缓存'+(loaded?'':'（缓存加载失败，请检查网络）')+'；可勾选其他品类重试');
@@ -8321,7 +8359,7 @@ function mkGrab(force){
     return
   }
 
-  var g=mkCat(),btn=document.getElementById('mkGrabBtn');btn.disabled=true;st.textContent='正在去 '+cids.length+' 家官网现场抓取（'+g.name+'）…';
+  var g=mkCat(),btn=document.getElementById('mkGrabBtn');btn.disabled=true;st.textContent='正在去 '+cids.length+' 家官网现场抓取（'+g.name+' × '+mkGasLabel()+'）…';
 
   var i=0,done=0,fail=0,liveOk=0;
 
@@ -8332,7 +8370,7 @@ function mkGrab(force){
         st.textContent='现场抓取未成功，正在回退预生成缓存…';
         mkEnsureCache(function(loaded){
           var g0=mkCat(),hit=0;
-          cids.forEach(function(id){var rec=MK_CACHE[String(id)+'|'+g0.key];if(rec&&rec.specs&&Object.keys(rec.specs).length){MK_DISC[id]=rec;hit++}});
+          cids.forEach(function(id){var rec=MK_CACHE[String(id)+'|'+g0.key];if(rec&&mkGasHit(rec)&&rec.specs&&Object.keys(rec.specs).length){MK_DISC[id]=rec;hit++}});
           mkRenderCompare();
           st.textContent=hit? ('已回退预生成缓存 '+hit+' 家（实时通道不可用）') : ('现场抓取与缓存均不可用，请稍后重试');
         });
@@ -8345,7 +8383,7 @@ function mkGrab(force){
             else{var cc=companies.filter(function(x){return String(x.id)===String(id)})[0]||{};missNames.push(cc.name||id)}
           }
         });
-        st.textContent='实时抓取：'+done+' 家提取到参数'+(pageOnly?'，'+pageOnly+' 家已找到官网产品页（官网未公开文字参数表，见简介与原文）':'')+(missNames.length?'，'+missNames.length+' 家未抓到（'+missNames.slice(0,4).join('、')+(missNames.length>4?'等':'')+'）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
+        st.textContent='实时抓取（'+mkGasLabel()+'）：'+done+' 家提取到参数'+(pageOnly?'，'+pageOnly+' 家已找到官网产品页（官网未公开文字参数表，见简介与原文）':'')+(missNames.length?'，'+missNames.length+' 家未抓到（'+missNames.slice(0,4).join('、')+(missNames.length>4?'等':'')+'）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
       }
       return;
     }
@@ -8353,7 +8391,8 @@ function mkGrab(force){
     var id=cids[i++],c=companies.filter(function(x){return String(x.id)===String(id)})[0]||{},site=c.website;
     if(!site){MK_DISC[id]={status:'fail',name:'',url:'',specs:{},steps:['该厂家未收录官网'],fetchedAt:''};fail++;task();return}
 
-    var u=liveBase+'api/discover?'+(MK_STATIC?MK_API_QS:'')+'site='+encodeURIComponent(site)+'&cat='+encodeURIComponent(g.key)+(force?'&refresh=1':'')+'&t='+Date.now();
+    var gasQs=MK_GAS.length?'&gas='+encodeURIComponent(MK_GAS.join(',')):'';
+    var u=liveBase+'api/discover?'+(MK_STATIC?MK_API_QS:'')+'site='+encodeURIComponent(site)+'&cat='+encodeURIComponent(g.key)+gasQs+(force?'&refresh=1':'')+'&t='+Date.now();
     fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(d){
       MK_DISC[id]=d;
       if(d&&d.status==='ok'){done++;liveOk++}else{if(d&&d.status==='empty'&&d.url){liveOk++}else{fail++}}
