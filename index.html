@@ -2330,7 +2330,7 @@
 
 
 
-      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 10:12 ｜ 版本 v38 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
+      <div class="meta" id="headerMeta" data-page-node-id="jtcB2EJCQ1S7yxgYcEDD6O">数据更新：2026-12-28 10:12 ｜ 版本 v39 ｜ 竞品总表 + 产品对比 + 客户行业地图 · 打开自动同步最新版</div>
 
 
 
@@ -7618,11 +7618,11 @@ document.getElementById('loginUser').addEventListener('keydown', function(e) { i
 
 
 
-var BUILD_TIME = '2026-12-28 10:12';
+var BUILD_TIME = '2026-12-28 10:42';
 
 
 
-var BUILD_VERSION = 'v38';  // 数据更新时间（每次部署时更新，精确到分钟）
+var BUILD_VERSION = 'v39';  // 数据更新时间（每次部署时更新，精确到分钟）
 
 
 
@@ -8122,7 +8122,7 @@ document.addEventListener('keydown', function(e) {
 
 
 
-  var LOCAL_BUILD = '2026-12-28 10:12';
+  var LOCAL_BUILD = '2026-12-28 10:42';
 
 
 
@@ -8337,15 +8337,15 @@ function mkGrab(force){
           st.textContent=hit? ('已回退预生成缓存 '+hit+' 家（实时通道不可用）') : ('现场抓取与缓存均不可用，请稍后重试');
         });
       }else{
-        var missNames=[];
+        var missNames=[],pageOnly=0;
         cids.forEach(function(id){
           var dd=MK_DISC[id];
           if(!dd||dd.status!=='ok'){
-            var cc=companies.filter(function(x){return String(x.id)===String(id)})[0]||{};
-            missNames.push(cc.name||id);
+            if(dd&&dd.status==='empty'&&dd.url){pageOnly++}
+            else{var cc=companies.filter(function(x){return String(x.id)===String(id)})[0]||{};missNames.push(cc.name||id)}
           }
         });
-        st.textContent='实时抓取成功 '+done+' 家'+(missNames.length?'，未抓到 '+missNames.length+' 家（'+missNames.slice(0,4).join('、')+(missNames.length>4?'等':'')+'：官网无对应文字参数或暂不可达，已保留快照）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
+        st.textContent='实时抓取：'+done+' 家提取到参数'+(pageOnly?'，'+pageOnly+' 家已找到官网产品页（官网未公开文字参数表，见简介与原文）':'')+(missNames.length?'，'+missNames.length+' 家未抓到（'+missNames.slice(0,4).join('、')+(missNames.length>4?'等':'')+'）':'')+' · '+new Date().toLocaleTimeString('zh-CN');
       }
       return;
     }
@@ -8356,7 +8356,7 @@ function mkGrab(force){
     var u=liveBase+'api/discover?'+(MK_STATIC?MK_API_QS:'')+'site='+encodeURIComponent(site)+'&cat='+encodeURIComponent(g.key)+(force?'&refresh=1':'')+'&t='+Date.now();
     fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(d){
       MK_DISC[id]=d;
-      if(d&&d.status==='ok'){done++;liveOk++}else{fail++}
+      if(d&&d.status==='ok'){done++;liveOk++}else{if(d&&d.status==='empty'&&d.url){liveOk++}else{fail++}}
     }).catch(function(e){MK_DISC[id]={status:'fail',steps:[String(e.message||e).slice(0,50)],specs:{}};fail++}).then(task)
   }
 
@@ -8387,7 +8387,7 @@ function mkRenderCompare(){
 
 
 
-  var h='<table class="mk-cmp"><thead><tr><th>对比项</th>'+rows.map(function(r){var d=r.d,badge=d.status==='ok'?'<span class="mk-badge ok">官网已抓取</span>':(d.status==='snapshot'?'<span class="mk-badge snap">离线快照</span>':'<span class="mk-badge fail">'+(d.status==='empty'?'未发现产品':'抓取失败')+'</span>');return '<th>'+mkEsc(r.c.name)+'<br><span style="font-weight:400;color:var(--text-secondary)">'+mkEsc((d.name||'未发现对应产品').slice(0,34))+'</span> '+badge+'</th>'}).join('')+'</tr></thead><tbody>';
+  var h='<table class="mk-cmp"><thead><tr><th>对比项</th>'+rows.map(function(r){var d=r.d,hasPage=d.status==='empty'&&!!d.url,badge=d.status==='ok'?'<span class="mk-badge ok">官网已抓取</span>':(d.status==='snapshot'?'<span class="mk-badge snap">离线快照</span>':(hasPage?'<span class="mk-badge snap">已找到产品页</span>':'<span class="mk-badge fail">'+(d.status==='empty'?'未发现产品':'抓取失败')+'</span>'));return '<th>'+mkEsc(r.c.name)+'<br><span style="font-weight:400;color:var(--text-secondary)">'+mkEsc((d.name||'未发现对应产品').slice(0,34))+'</span> '+badge+'</th>'}).join('')+'</tr></thead><tbody>';
 
 
 
@@ -8395,6 +8395,7 @@ function mkRenderCompare(){
 
 
 
+  h+='<tr><th>产品简介</th>'+rows.map(function(r){var d=r.d,txt=d.desc||((d.steps&&d.steps.length)?d.steps[d.steps.length-1]:'官网未提供文字说明');return '<td style="font-size:11px;line-height:1.5;color:var(--text-secondary)">'+mkEsc(String(txt).slice(0,150))+'</td>'}).join('')+'</tr>';
   h+='<tr><th>官网原文</th>'+rows.map(function(r){var d=r.d;return '<td>'+(d.url?'<a href="'+mkEsc(d.url)+'" target="_blank" rel="noopener">'+mkEsc((d.srcName||'官网产品页')+' ↗')+'</a>':'<span style="color:var(--text-tertiary)">无可用链接</span>')+'<br><span style="color:var(--text-tertiary);font-size:11px">'+mkEsc(d.fetchedAt||'')+(d.steps&&d.steps.length?' · '+mkEsc(String(d.steps[d.steps.length-1]).slice(0,34)):'')+'</span></td>'}).join('')+'</tr>';
 
 
